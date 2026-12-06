@@ -1,0 +1,1 @@
+location-name: Lompoc Valley Medical Center source-page-url: https://lompocvalleymedicalcenter.pg.revenuemasters.com/disclaimer? mrf-url: https://lompocvalleymedicalcenter.pg.revenuemasters.com/cdm-files/956001880_lompoc-valley-medical-center_standardcharges.csv contact-name: Dustin Cheney contact-email: cheneyd@lompocvmc.com

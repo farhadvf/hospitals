@@ -1,0 +1,8 @@
+location-name: Ed Fraser Memorial Hospital
+
+source-page-url: https://edfraserhospital.com/for-patients/price-estimates/price-transparency/
+
+mrf-url:https://hospitalpricetransparencyfiles.com/baker-county-medical-services-inc/593202547_Baker-County-Medical-Services-Inc_standardcharges.csv
+
+contact-name: Dana Freeman
+contact-email: DMFreeman@bcmedsvcs.com

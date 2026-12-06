@@ -1,0 +1,4 @@
+location-name: Copley Hospital
+source-page-url: https://www.copleyvt.org/03-0179423_Copley-Hospital_standardcharges.csv
+contact-name: Jeff Hebert
+contact-email: JHebert@chsi.org

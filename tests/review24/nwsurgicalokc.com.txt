@@ -1,0 +1,9 @@
+location-name: Northwest Surgical Hospital
+
+source-page-url: https://nwsurgicalokc.com/about/hospital-pricing-information
+
+mrf-url: https://mrfs.hyvehealthcare.com/USPI/731612939_tpg-hospital-llc_standardcharges.csv
+
+contact-name: Stephen Taylor
+
+contact-email: staylor@chcares.com

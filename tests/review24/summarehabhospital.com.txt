@@ -1,0 +1,5 @@
+location-name: Summa Rehab Hospital, LLC
+source-page-url: https://summarehabhospital.com/price-transparency/
+mrf-url: https://summarehabhospital.com/wp-content/uploads/sites/41/2026/06/271952573_Summa_Rehabilitation_Hospital_Standard-Charges.csv
+contact-name: Julie Cuppett
+contact-email: juliecuppett@ernesthealth.com

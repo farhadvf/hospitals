@@ -1,0 +1,9 @@
+location-name: Beaver Valley Hospital
+
+source-page-url: https://ezcost.info/beaver-valley-hospital
+
+mrf-url: https://hospitalpricetransparencyfiles.com/beaver-valley-hospital/870271937_Beaver-Valley-Hospital_standardcharges.csv
+
+contact-name: Tyler Moss
+
+contact-email: tmoss@beaverhospital.net

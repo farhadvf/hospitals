@@ -1,0 +1,425 @@
+location-name: PAM Rehabilitation Hospital of Clear Lake
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RehabHospitalOfClearLake/8508
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/8508/465646835_clear-lake-institute-for-rehabilitation-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Rehabilitation Hospital of Clear Lake - North Campus
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RehabHospitalOfClearLake/8508
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/8508/465646835_clear-lake-institute-for-rehabilitation-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Rehabilitation Hospital of Humble
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RehabHospitalOfClearLake/8508
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/8508/465646835_clear-lake-institute-for-rehabilitation-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Rehabilitation Hospital of Centennial Hills
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RehabHospitalCentennialHills/8509
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/8509/611772282_pam-squared-at-las-vegas-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Henderson
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RehabHospitalCentennialHills/8509
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/8509/611772282_pam-squared-at-las-vegas-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: Rehabilitation Hospital of Overland Park
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RebahHospitalOverlandPark/8510
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/8510/320414398_heartland-rehabilitation-hospital-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of El Paso
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RehabilitationHospitalofElPaso/9707
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/9707/814567893_cobalt-rehabilitation-hospital-el-paso-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Sugar Land
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RehabilitationHospitalofSugarLand/9709
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/9709/873373520_pam-health-rehabilitation-hospital-of-sugar-land-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Greater Indiana - South Campus
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMHealthRehabilitationHospitalofGreaterIndiana/9953
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/9953/823120904_cobalt-rehabilitation-hospital-louisville-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Greater Indiana - North Campus
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMHealthRehabilitationHospitalofGreaterIndiana/9953
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/9953/823120904_cobalt-rehabilitation-hospital-louisville-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Surprise
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RehabilitationHospitalofSurprise/9954
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/9954/455112416_cobalt-rehabilitation-hospital-iv-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Westminster
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMHealthRehabilitationHospitalofWestminster/9955
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/9955/845146231_cobalt-rehabilitation-hospital-denver-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Golden
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMHealthRehabilitationHospitalofWestminster/9955
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/9955/845146231_cobalt-rehabilitation-hospital-denver-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Specialty Hospital at Heritage Valley
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMHealthSpecialtyHospitalatHeritageValley/9956
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/9956/812495573_curahealth-heritage-valley-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Specialty Hospital of Jacksonville
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMHealthSpecialtyHospitalofJacksonville/9957
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/9957/823087954_curahealth-jacksonville-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Specialty Hospital of Pittsburgh
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMHealthSpecialtyHospitalofPittsburgh/9959
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/9959/812451457_curahealth-pittsburgh-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Specialty Hospital of Stoughton
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/SpecialtyHospitalofStoughton/9961
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/9961/812244858_curahealth-stoughton-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: Voyages of Sugar Land
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/VoyagesofSugarLandBehavioralHealth/9968
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/9968/851215490_voyages-of-sugar-land-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Specialty Hospital of Oklahoma City
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMHealthSpecialtyHospitalofOklahomaCity/10000
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10000/812471465_curahealth-oklahoma-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Georgetown
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RehabHospitalofGeorgetownSussex/10113
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10113/853049458_pam-rehabilitation-hospital-of-georgetown-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Jupiter
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMHealthRehabilitationHospitalofJupiter/10166
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10166/853967068_pam-rehabilitation-hospital-of-jupiter-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Miamisburg
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMHealthRehabilitationHospitalofMiamisburg/10167
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10167/863852918_pam-rehabilitation-hospital-of-dayton-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Tavares
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMHealthRehabilitationHospitalofTavares/10168
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10168/871708365_pam-rehabilitation-hospital-of-tavares-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Winter Garden
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMHealthRehabilitationHospitalofTavares/10168
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10168/871708365_pam-rehabilitation-hospital-of-tavares-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Ocoee
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMHealthRehabilitationHospitalofTavares/10168
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10168/871708365_pam-rehabilitation-hospital-of-tavares-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Orange City
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMHealthRehabilitationHospitalofTavares/10168
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10168/871708365_pam-rehabilitation-hospital-of-tavares-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: Specialty Hospital of San Antonio
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/pamSpecialtySanAntonio/10755
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10755/455496771_warm-springs-specialty-hospital-of-san-antonio-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Greeley
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMHealthRehabilitationHospitalofGreeley/10811
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10811/880572519_pam-rehabilitation-hospital-of-greeley-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Venice
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMHealthRehabilitationHospitalofVenice/10812
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10812/863413659_pam-rehabilitation-hospital-of-venice-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Specialty Hospital of Shreveport
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/SpecialtyHospitalShreveport/10963
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10963/842770812_pam-specialty-hospital-of-shreveport-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Specialty Hospital of Reno
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/SpecialtyHospitalSparks/10964
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10964/842782634_pam-specialty-hospital-of-reno-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Rehabilitation Hospital of Dover
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RehabHospitalDover/10965
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10965/320518669_pam-squared-at-dover-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Rehabilitation Hospital of Fargo
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RehabHospitalFargo/10966
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10966/850945971_pam-cubed-rehabilitation-hospital-of-fargo-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: Specialty Hospital of Las Vegas
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/SpecialtyHospitalLasVegas/10971
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10971/842783143_pam-specialty-hospital-of-las-vegas-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Specialty Hospital of Wilkes-Barre
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/SpecialtyHospitalWilkesBarre/10972
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10972/464942828_post-acute-medical-at-nanticoke-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Specialty Hospital of Rocky Mount
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/SpecialtyHospitalRockyMount/10973
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10973/842694136_pam-specialty-hospital-of-rocky-mount-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Specialty Hospital of Miamisburg
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/SpecialtyHospitalDayton/10976
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10976/842771356_pam-specialty-hospital-of-dayton-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Specialty Hospital of Denver
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/SpecialtyHospitalDenver/10977
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10977/842669809_pam-specialty-hospital-of-denver-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Specialty Hospital of Hammond
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/SpecialtyHospitalHammond/10978
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10978/300752846_post-acute-medical-at-hammond-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Rehabilitation Hospital of Tulsa
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMRehabHospitalTulsa/10979
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10979/473895137_post-acute-medical-rehabilitation-hospital-of-tulsa-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Specialty Hospital of Covington
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMSpecialtyHospitalCovington/10982
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10982/271148063_pam-ii-of-covington-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: St. Luke's Rehabilitation Hospital
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/StLukesRehabilitation/10983
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10983/261207854_st-lukes-rehabilitation-hospital-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Specialty Hospital of Tulsa
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/SpecialtyHospitalTulsa/10984
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10984/462632812_post-acute-specialty-hospital-of-tulsa-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Specialty Hospital of Luling
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/SpecialtyHospLuling/10988
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10988/383743549_post-acute-medical-at-luling-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: Warm Springs Rehabilitation Center Lockhart
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/SpecialtyHospLuling/10988
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10988/383743549_post-acute-medical-at-luling-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Specialty Hospital of New Braunfels
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/SpecialtyHospitalNewBraunfels/10990
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10990/453321940_post-acute-medical-of-new-braunfels-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Specialty Hospital of Texarkana
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMSpecialtyHospitalTexarkana/10991
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10991/471646382_pam-squared-at-texarkana-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Specialty Hospital of Victoria North
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/VictoriaNorthSoutheast/10993
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10993/383743547_post-acute-medical-at-victoria-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Specialty Hospital of Victoria Southeast
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/VictoriaNorthSoutheast/10993
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10993/383743547_post-acute-medical-at-victoria-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Rehabilitation Hospital of Victoria
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RehabHospitalVictoria/10995
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10995/455130510_warm-springs-rehabilitation-hospital-of-victoria-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Rehabilitation Hospital of Corpus Christi
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMRehabHospitalCorpusChristi/11006
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11006/371795725_post-acute-medical-rehabilitation-hospital-of-corpus-christi-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Specialty Hospital of Corpus Christi Bayfront
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMSpecialtlCorpusChristiNorth/11007
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11007/471678394_pam-squared-at-corpus-christi-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Specialty Hospital of Corpus Christi North
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMSpecialtlCorpusChristiNorth/11007
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11007/471678394_pam-squared-at-corpus-christi-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: Specialty Hospital of San Antonio Medical Center South
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/SpecialtyHospitalSanAntonioMedicalCenter/11035
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11035/842809028_pam-specialty-hospital-of-san-antonio-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: Warm Springs Rehabilitation Hospital of San Antonio
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/WarmSpringsSanAntonio/11039
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11039/383743546_post-acute-medical-at-san-antonio-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital Northeast San Antonio
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/WarmSpringsSanAntonio/11039
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11039/383743546_post-acute-medical-at-san-antonio-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: Warm Springs Rehabilitation Hospital of Westover Hills
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/WarmSpringsSanAntonio/11039
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11039/383743546_post-acute-medical-at-san-antonio-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital Of Thousand Oaks
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/WarmSpringsSanAntonio/11039
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11039/383743546_post-acute-medical-at-san-antonio-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Wausau
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RehabHospitalofWausau/11105
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11105/874772758_pam-rehabilitation-hospital-of-wausau-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Specialty Hospital of Sarasota
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/SpecialtyHospitalSarasota/11106
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11106/842670518_pam-specialty-hospital-of-sarasota-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: Warm Springs Rehabilitation Hospital of Kyle
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RehabHospitalKyle/11141
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11141/800919670_warm-springs-rehabilitation-hospital-of-kyle-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Rehabilitation Hospital of Round Rock
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RehabHospitalRoundRock/11142
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11142/814265707_pam-rehabilitation-hospital-of-round-rock-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Rehabilitation Hospital of Allen
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RehabAllenRichardson/11144
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11144/462071012_post-acute-medical-at-allen-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Rehabilitation Hospital of Richardson
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RehabAllenRichardson/11144
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11144/462071012_post-acute-medical-at-allen-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Dallas
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RehabAllenRichardson/11144
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11144/462071012_post-acute-medical-at-allen-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Rehabilitation Hospital of Beaumont
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RehabilitationHospitalBeaumont/11145
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11145/611781734_pam-squared-at-beaumont-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Katy
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RehabilitationHospitalOfKaty/11148
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11148/830567637_curahealth-houston-heights-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: Voyages Behavioral Health of Conroe
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/VoyagesBehavioralHealthofConroe/11328
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11328/921353734_voyages-of-conroe-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Hampden
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMHealthRehabilitationHospitalofHampden/12911
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/12911/992415215-1275493504_pam-health-rehabilitation-hospital-of-hampden_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Waterbury
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMHealthRehabilitationHospitalofWaterbury/100330
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/100330/872779387-1275321531_pam-health-at-waterbury-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com
+
+location-name: PAM Health Rehabilitation Hospital of Wiregrass Ranch
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PAMHealthRehabilitationHospitalofWiregrassRanch/100331
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/100331/934458963-1699565242_pam-rehabilitation-hospital-of-wiregrass-ranch-llc_standardcharges.csv
+contact-name: Paula Richburg
+contact-email: prichburg@pamhealth.com

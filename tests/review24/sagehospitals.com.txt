@@ -1,0 +1,47 @@
+location-name: SAGE Specialty Hospital 
+source-page-url: https://sagehospitals.com/baton-rouge-ltac/
+mrf-url: https://sagehospitals.com/wp-content/uploads/2026/05/822505654_sage-specialty-hospital_standardcharges-1.csv
+contact-name: Patrick Mitchell
+contact-email: pmitchell@stjosephholdings.com
+
+location-name: SAGE Rehabilitation Hospital
+source-page-url: https://sagehospitals.com/baton-rouge-inpatient-rehab/
+mrf-url: https://sagehospitals.com/wp-content/uploads/2026/05/263615886_sage-rehabilitation-hospital_standardcharges.csv
+contact-name: Patrick Mitchell
+contact-email: pmitchell@stjosephholdings.com
+
+location-name: SAGE Specialty Hospital in Lake Charles
+source-page-url: https://sagehospitals.com/lake-charles-ltac/
+mrf-url: https://sagehospitals.com/wp-content/uploads/2026/05/333309531_sage-specialty-hospital-of-lake-charles_standardcharges.csv
+contact-name: Patrick Mitchell
+contact-email: pmitchell@stjosephholdings.com
+
+location-name: SAGE Specialty Hospital of Opelousas
+source-page-url: https://sagehospitals.com/opelousas-ltac/
+mrf-url: https://sagehospitals.com/wp-content/uploads/2026/05/853359314_sage-specialty-hospital-of-opelousas_standardcharges.csv
+contact-name: Patrick Mitchell
+contact-email: pmitchell@stjosephholdings.com
+
+location-name: SAGE Rehabilitation Hospital of Ascension
+source-page-url: https://sagehospitals.com/gonzales-inpatient-rehab/
+mrf-url: https://sagehospitals.com/wp-content/uploads/2026/05/263615886_sage-gonzales_standardcharges.csv
+contact-name: Patrick Mitchell
+contact-email: pmitchell@stjosephholdings.com
+
+location-name: SAGE Specialty Hospital of Wichita Falls
+source-page-url: https://sagehospitals.com/wichita-falls-ltac/
+mrf-url: https://sagehospitals.com/wp-content/uploads/2026/09/392965566_sage-specialty-of-wichita-falls_standardcharges.csv
+contact-name: Patrick Mitchell
+contact-email: pmitchell@stjosephholdings.com
+
+location-name: SAGE Specialty & Rehabilitation Center of Lafayette
+source-page-url: https://sagehospitals.com/lafayette-ltac-rehabilitation
+mrf-url: https://sagehospitals.com/wp-content/uploads/2026/05/853359314_sage-specialty-and-rehabilitation-center-of-lafayette_standardcharges.csv
+contact-name: Patrick Mitchell
+contact-email: pmitchell@stjosephholdings.com
+
+location-name: Sage Rehabilitation Hospital & Outpatient Services in Denham Springs
+source-page-url: https://sagehospitals.com/denham-springs-ltac
+mrf-url: https://sagehospitals.com/wp-content/uploads/2026/05/822505654_sage-specialty-hospital_standardcharges.csv
+contact-name: Patrick Mitchell
+contact-email: pmitchell@stjosephholdings.com

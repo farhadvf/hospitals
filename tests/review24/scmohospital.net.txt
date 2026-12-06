@@ -1,0 +1,9 @@
+location-name: Scotland County Hospital
+
+source-page-url: https://scmohospital.net/about-us/price-transparency/
+
+mrf-url: https://scmohospital.pt.panaceainc.com/MRFDownload/scmohospital/scotlandcounty
+
+contact-name: Brent Peirick
+
+contact-email: peirickb@scmhnet.com

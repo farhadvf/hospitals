@@ -1,0 +1,9 @@
+location-name: Valleywise Health Medical Center
+
+source-page-url: https://valleywisehealth.org/patients/hospital-price-transparency/
+
+mrf-url: https://valleywise.pt.panaceainc.com/MRFDownload/valleywise/valleywise
+
+contact-name: Renee Clarke
+
+contact-email: renee.clarke@valleywisehealth.org

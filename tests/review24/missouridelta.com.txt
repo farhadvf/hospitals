@@ -1,0 +1,9 @@
+location-name: Missouri Delta Medical Center
+
+source-page-url: https://app.vestacare.com/patientportal/#pt?mp=mdmc
+
+mrf-url: https://app.vestacare.com/download/csv/43-0633449_missourideltamedicalcenter_standardcharges.csv
+
+contact-name: Carolyn S Garner
+
+contact-email: csgarner@missouridelta.com
