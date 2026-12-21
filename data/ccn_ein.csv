@@ -55,6 +55,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 010138,63-0961535,Hill Hospital Of Sumter County,York,AL,,1,1,https://hillhospital.pt.panaceainc.com/MRFDownload/hillhospital/hillhospital,price-file name
 010039,63-0845288,Huntsville Hospital,Huntsville,AL,,1,1,https://www.huntsvillehospital.org/images/pricetransparency/630845288_Huntsville-Hospital_standardcharges.csv,price-file name
 012006,20-3713023,Infirmary Ltac Hospital,Mobile,AL,,1,1,https://www.infirmaryhealth.org/documents/price%20transparency%20files/203713023_Infirmary-Long-Term-Acute-Care-Hospital_standardcharges(1).csv,price-file name
+010781,63-6004960,J Paul Jones Hospital,Camden,AL,,1,1,https://jpauljones.pt.panaceainc.com/MRFDownload/jpauljones/jpauljones,price-file name
 010168,33-1058243,Jack Hughston Memorial Hospital,Phenix City,AL,,1,1,https://al.hughston.com/wp-content/uploads/sites/8/2026/10/331058243_jack-hughston-memorial-hospital_standardcharges.json,price-file name
 010024,63-6001820,Jackson Hospital & Clinic Inc,Montgomery,AL,,1,1,https://cdn.accureg.net/trans/jackson/63-6001820_Jackson-Hospital_standardcharges.csv,price-file name
 010128,92-0735990,Jackson Medical Center,Jackson,AL,,1,1,http://www.jmc.org/docs/920735990_jackson-medical-center_standardcharges.csv,price-file name
@@ -183,6 +184,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 043037,30-1200418,Mercy Rehabilitation Hospital,Fort Smith,AR,,1,2,https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/301200418_mercy-rehabilitation-hospital-fortsmith-llc_standardcharges.csv,price-file name
 040078,62-1769635,National Park Medical Center,Hot Springs,AR,,1,2,https://www.nationalparkmedical.com/docs/ahnationalparkmedicalcenterlibraries/hcl/mrf3q262/62-1769635_national-park-medical-center_standardcharges.csv.zip,price-file name
 040017,71-0787860,North Arkansas Regional Medical Center,Harrison,AR,,1,1,https://www.narmc.com/images/710787860_north-arkansas-regional-medical-center_standardcharges.csv,price-file name
+040022,43-1704371,Northwest Medical Center-Springdale,Springdale,AR,,1,3,https://HospitalPriceDisclosure.com/download.aspx?pi=6jfsMTxTRHjVyzbY3hcASw*-*,price-file name
 040784,71-0766341,Ouachita County Medical Center,Camden,AR,,1,1,https://s3.amazonaws.com/ycubaa-production-marlin-1-charge-management-public/facilities/f76605c4-3372-458f-b443-765cba65564a/710766341_OUACHITA-COUNTY-MEDICAL-CENTER_standardcharges.csv,price-file name
 041313,71-0407683,Ozark Health,Clinton,AR,,1,1,https://ozarkhealth.net/sites/default/files/pdf/710407683_ozark-health-inc_standardcharges.csv,price-file name
 041331,43-1592082,Ozarks Community Hospital Of Gravette,Gravette,AR,,1,1,https://ochonline.net/wp-content/uploads/pricing/431592082_Ozarks-Community-Hospital_standardcharges.zip,price-file name
@@ -192,6 +194,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 044020,26-3679084,Riverview Behavioral Health,Texarkana,AR,,1,1,https://www.riverviewbehavioralhealth.com/wp-content/uploads/pricing/2026/215/26-3679084_Riverview-Behavioral-Health-LLC_standardcharges.csv,price-file name
 040084,81-2816675,Saline Memorial Hospital,Benton,AR,,1,1,https://www.salinememorial.org/docs/ahsalinememorialhospitallibraries/hcl/mrf3q262/812816675_saline-memorial-hospital_standardcharges.csv,price-file name
 041333,85-3389374,Sevier County Medical Center,De Queen,AR,,1,1,https://www.seviercountymedical.com/s/853389374_sevier-county-medical-center_standardcharges.csv,price-file name
+040001,43-1240629,Siloam Springs Regional Hospital,Siloam Springs,AR,,1,2,https://HospitalPriceDisclosure.com/download.aspx?pi=kRmBnD6aD0e*_*NlViyBseoA*-*,price-file name
 040088,92-3616260,South Arkansas Regional Hospital Llc,El Dorado,AR,,1,1,https://machine-readable-files.com/south-arkansas-regional-hospital/923616260_south-arkansas-regional-hospital_standardcharges.csv,price-file name
 040782,80-0370789,South Mississippi County Regional Medical Center,Osceola,AR,,1,1,https://www.mchsys.org/assets/MCHS-Theme1/price-transparency/800370789_MCHS-SMC-REGIONAL-MEDICAL-CENTER_standardcharges.zip,price-file name
 041335,99-4554436,Southwest Arkansas Regional Medical Center Llc,Hope,AR,,1,1,https://www.swarmc.org/wp-content/uploads/2026/05/994554436_southwest-arkansas-regional-medical-center_standardcharges.csv,price-file name
@@ -886,7 +889,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 103077,93-4647133,Exalt Health Rehabilitation Hospital Orange Park,Orange Park,FL,,1,1,https://cdn.sanity.io/files/iwinox4q/production/31de403b15e13f67e2d75c36696d0581854f9041.csv/934647133_Exalt-Health-Rehabilitation-Hospital-Orange-Park_standardcharges.csv,price-file name
 103074,92-2716169,Exalt Health Rehabilitation Hospital Wildwood,Wildwood,FL,,1,1,https://cdn.sanity.io/files/iwinox4q/production/fb7ef1fbc998bab04a42cffeb51ece056314c934.csv/922716169_Exalt-Health-Rehabilitation-Hospital-Wildwood_standardcharges.csv,price-file name
 101312,82-1682066,Fishermen's Community Hospital,Marathon,FL,,1,1,https://baptisthealth.net/-/media/Documents/Patient-Resources/Patient-Pricing/Apr-2026/821682066_fishermens-health-inc_standardcharges.zip,price-file name
-100090,59-0675143,Flagler Hospital,Saint Augustine,FL,,0,1,,"IRS 990 Schedule H (PLANTE &amp; MORAN PLLC, tax year ending 2023-09-30; facility 'FLAGLER HOSPITAL INC', matched by zip+address)"
+100090,59-0675143,Flagler Hospital,Saint Augustine,FL,,1,1,https://ufhealth.pt.panaceainc.com/MRFDownload/ufhealth/uf-stjohns,price-file name
 103068,88-3071771,Florida Rehabilitation Hospital At Tampa,Temple Terrace,FL,,1,1,https://hospitalpricedisclosure.com/download.aspx?pi=PUMN8AXfu*__*zHLTm4o5ODEA*-*,price-file name
 104026,20-1021229,Fort Lauderdale Behavioral Health Center,Oakland Park,FL,,1,1,https://uhsfilecdn.eskycity.net/bh/201021229_ft-lauderdale_standardcharges.csv,price-file name
 101305,06-1766026,George E Weems Memorial Hospital,Apalachicola,FL,,1,1,https://www.weemsmemorial.com/wp-content/uploads/2026/10/061766026_franklin-county-board-of-county-commissioners-george-e-weems-memorial-hospital_standardcharges.csv,price-file name
@@ -998,6 +1001,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 100087,59-6012500,Sarasota Memorial Hospital,Sarasota,FL,,1,2,https://www.smh.com/Portals/0/Documents/Financial/596012500_sarasota-memorial-hospital_standardcharges.csv,price-file name
 100359,59-6012500,Sarasota Memorial Hospital - Venice,North Venice,FL,,1,2,https://www.smh.com/Portals/0/Documents/Financial/596012500_Sarasota-Memorial-Hospital-Venice_standardcharges.csv,price-file name
 103034,63-1134647,Sea Pines Rehab Hosp Affiliate Of Encompass Health,Melbourne,FL,,1,1,https://edge.sitecorecloud.io/encompasshee178-encompasshed9db-prodb258-07da/media/Project/EncompassHealth/encompasshealth/Files/1-price-transparency/631134647_Sea-Pines-Rehabilitation-Hospital-an-affiliate-of-Encompass-Health_standardcharges.csv,price-file name
+100001,59-2142859,Shands Jacksonville,Jacksonville,FL,,1,2,https://ufhealth.pt.panaceainc.com/MRFDownload/ufhealth/uf-jax,price-file name
 100132,59-0594631,South Florida Baptist Hospital,Plant City,FL,,1,1,https://baycare.org/-/media/project/baycare/consumer-portal/billing-and-insurance/pricing-files-compressed/590594631_SouthFloridaBaptistHospital_standardcharges.zip,price-file name
 100154,59-0872594,South Miami Hospital,Miami,FL,,1,1,https://baptisthealth.net/-/media/Documents/Patient-Resources/Patient-Pricing/Apr-2026/590872594_south-miami-hospital_standardcharges.zip,price-file name
 104057,26-0800286,Springbrook Hospital,Brooksville,FL,,1,1,https://www.springbrookhospital.org/wp-content/uploads/260800286_Springbrook-Hospital_standardcharges.csv,price-file name
@@ -1016,7 +1020,11 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 103051,84-4952844,Tampa General Rehabilitation Hospital,Tampa,FL,,1,1,https://www.tampageneralrehabhospital.com/docs/irftghrehabilitationhospitallibraries/mar2026/844952844_tampa-rehabilitation-hospital-llc_standardcharges.csv.zip,price-file name
 104071,32-0235544,The Vines Hospital,Ocala,FL,,1,1,https://uhsfilecdn.eskycity.net/bh/320235544_vines_standardcharges.csv,price-file name
 100350,85-4247323,Ucf Lake Nona Hospital,Orlando,FL,,1,1,https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/85-4247323_UCF-LAKE-NONA-HOSPITAL_standardcharges.json?si=pt-json-access-policy&spr=https&sv=2024-11-04&sr=c&sig=o5IofreS%2F7ETlsnhPakPWCwHVVUZRobywQ5wUKGjVuQ%3D,price-file name
-100084,59-0878982,Uf Health Leesburg Hospital,Leesburg,FL,,0,1,,"IRS 990 Schedule H (CROWE LLP, tax year ending 2024-06-30; facility 'UF HEALTH LEESBURG HOSPITAL', matched by zip+address)"
+100084,59-0878982,Uf Health Leesburg Hospital,Leesburg,FL,,1,2,https://ufhealth.pt.panaceainc.com/MRFDownload/ufhealth/uf-lee,price-file name
+103046,59-0878982,Uf Health Rehabilitation Hospital,Gainesville,FL,,1,2,https://ufhealth.pt.panaceainc.com/MRFDownload/ufhealth/uf-lee,price-file name
+103067,59-2142859,Uf Health Rehabilitation Hospital - Jacksonville,Jacksonville,FL,,1,2,https://ufhealth.pt.panaceainc.com/MRFDownload/ufhealth/uf-jax,price-file name
+100113,59-1943502,Uf Health Shands Hospital,Gainesville,FL,,1,1,https://ufhealth.pt.panaceainc.com/MRFDownload/ufhealth/uf-shands,price-file name
+100079,59-2616017,Univ Of Miami Hospital And Clinics-Sylvester Compr,Miami,FL,,1,1,https://miami.box.com/shared/static/9gnzw3mzsn6j0zbe7fcmggg0yj19e6h9.csv,price-file name
 100079,59-0624458,Univ Of Miami Hospital And Clinics-Sylvester Compr,Miami,FL,,0,1,,"IRS 990 Schedule H (KPMG LLP, tax year ending 2024-05-31; facility 'University of Miami Hospital &amp; Clinics', matched by zip+address)"
 104076,20-5202458,University Behavioral Center,Orlando,FL,,1,1,https://uhsfilecdn.eskycity.net/bh/205202458_university-bh_standardcharges.csv,price-file name
 100224,61-0947837,University Hospital And Medical Center,Tamarac,FL,,1,3,https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/61-0947837_HCA-FLORIDA-BRANDON-HOSPITAL_standardcharges.json?si=pt-json-access-policy&spr=https&sv=2024-11-04&sr=c&sig=o5IofreS%2F7ETlsnhPakPWCwHVVUZRobywQ5wUKGjVuQ%3D,price-file name
@@ -1192,7 +1200,6 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 121300,99-0262194,Kauai Veterans Memorial Hospital,Waimea,HI,,1,1,https://tq-consumer-static-prd.turquoise.health/consumer-downloads/machine-readable-files/990262194_kauai-veterans-memorial-hospital_standardcharges.csv,price-file name
 121302,99-0262197,Kohala Hospital,Kapaau,HI,,1,1,https://tq-consumer-static-prd.turquoise.health/consumer-downloads/machine-readable-files/990262197_kohala-hospital_standardcharges.csv,price-file name
 120019,99-0262196,Kona Community Hospital,Kealakekua,HI,,1,1,https://tq-consumer-static-prd.turquoise.health/consumer-downloads/machine-readable-files/990262196_kona-community-hospital_standardcharges.csv,price-file name
-120007,99-0074139,Kuakini Medical Center,Honolulu,HI,1215939335,1,1,https://kuakini.pt.panaceainc.com/MRFDownload/kuakini/kuakini,price-file name
 121308,81-1559375,Kula Hospital,Kula,HI,,1,3,https://mauihealth.org/clientfiles/getfile/811559375-kulahospital-standardcharges.csv,price-file name
 121308,94-1105628,Kula Hospital,Kula,HI,,0,39,,"IRS 990 Schedule H (PwC US Tax LLP, tax year ending 2024-12-31; facility 'KULA HOSPITAL', matched by zip+address)"
 121305,81-1559375,Lanai Community Hospital,Lanai City,HI,,1,3,https://mauihealth.org/clientfiles/getfile/811559375-lanaicommunityhospital-standardcharges.csv,price-file name
@@ -1227,7 +1234,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 164006,82-2763418,Eagle View Behavioral Health,Bettendorf,IA,,1,1,https://eagleviewbh.com/822763418_sbh-davenport-llc_standardcharges.json,price-file name
 163026,83-1589139,Eastern Iowa Rehabilitation Hospital Llc,Coralville,IA,,1,1,https://www.easterniowarehabhospital.com/docs/zirfeasterniowarehabilitationhospitallibraries/mar2026/831589139_eastern-iowa-rehabilitation-hospital_standardcharges.csv.zip,price-file name
 160117,42-0680354,Finley Hospital,Dubuque,IA,,1,1,https://sthpiprd.blob.core.windows.net/machine-readable-files/7943/420680354_the-finley-hospital_standardcharges.csv,price-file name
-160033,42-1418847,Genesis Medical Center-Davenport,Davenport,IA,1972542264,1,2,https://trinityhealth.pt.panaceainc.com/MRFDownload/trinityhealth/genesishealth-east,price-file name
+160033,42-1418847,Genesis Medical Center-Davenport,Davenport,IA,1972542264,2,2,https://trinityhealth.pt.panaceainc.com/MRFDownload/trinityhealth/genesishealth-east,price-file name
 161365,42-6037626,Greater Regional Medical Center,Creston,IA,,1,1,https://greaterregional.sharepoint.com/:x:/s/GRMCIntranet/IQCz7LbBFifWS7xPlRk0IVMsATpq6GP3kAnRx0H325K3jtU?e=NhQHec&download=1,price-file name
 161325,42-6037888,Greene County Medical Center,Jefferson,IA,,1,1,https://www.gcmchealth.com/filesimages/PriceTransparency/426037888_Greene-County-Medical-Center_StandardCharges.csv,price-file name
 160147,42-0933383,Grinnell Regional Medical Center,Grinnell,IA,,1,1,https://sthpiprd.blob.core.windows.net/machine-readable-files/7944/420933383_grinnell-regional-medical-center_standardcharges.csv,price-file name
@@ -1315,6 +1322,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 130007,82-0200895,Saint Alphonsus Regional Medical Center,Boise,ID,,1,1,https://hpt.trinity-health.org/820200895_saint-alphonsus-regional-medical-center-boise_standardcharges.zip,price-file name
 133028,82-4272202,Saint Alphonsus Regional Rehabilitation Hospital,Boise,ID,,1,1,https://edge.sitecorecloud.io/encompasshee178-encompasshed9db-prodb258-07da/media/Project/EncompassHealth/encompasshealth/Files/1-price-transparency/824272202_Saint-Alphonsus-Regional-Rehabilitation-Hospital-an-affiliate-of-Encompass-Health_standardcharges.csv,price-file name
 131314,82-6003924,Shoshone Medical Center,Kellogg,ID,,1,1,https://mrfs.hyvehealthcare.com/WestShoshoneHospitalDistrict/826003924_west-shoshone-hospital-district_standardcharges.csv,price-file name
+130003,36-4851166,St Joseph Regional Medical Center,Lewiston,ID,,1,1,https://hospitalpricedisclosure.com/Download.aspx?pi=HEe7rvjeIIxdn6QxdPT9Hg*-*,price-file name
 131311,82-0161600,St Luke's Elmore Medical Center,Mountain Home,ID,,1,2,https://assets.slhs.org/download/assets/820161600_St-Lukes-Regional-Medical-Center-LTD_standardcharges.csv/58d75b022a1e11f1b53a0a82e5b91713,price-file name
 131310,56-2570686,St Luke's Jerome,Jerome,ID,,1,2,https://assets.slhs.org/download/assets/562570686_St-Lukes-Magic-Valley-Regional-Medical-Center-LTD_standardcharges.csv/c858a3662a2111f192bf16988bbe7db4,price-file name
 131312,27-3311774,St Luke's McCall,McCall,ID,,1,1,https://assets.slhs.org/download/assets/273311774_St-Lukes-McCall-LTD_standardcharges.csv/8ce4df342a2111f1b690eeb323b4f562,price-file name
@@ -2460,7 +2468,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 260034,43-6052772,Bates County Memorial Hospital,Butler,MO,,1,1,https://sthpiprd.blob.core.windows.net/machine-readable-files/7803/436052772_bates-county-memorial-hospital_standardcharges.csv,price-file name
 260321,38-1490190,Beacon Surgery Center,Lees Summit,MO,,1,2,https://www.beaconhealthsystem.org/wp-content/uploads/2026/03/381490190-Beacon-Dowagiac-Hospital-Standard-Charges.csv?v=2,price-file name
 260214,20-0851062,Belton Regional Medical Center,Belton,MO,,1,1,https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/20-0851062_BELTON-REGIONAL-MEDICAL-CENTER_standardcharges.json?si=pt-json-access-policy&spr=https&sv=2024-11-04&sr=c&sig=o5IofreS%2F7ETlsnhPakPWCwHVVUZRobywQ5wUKGjVuQ%3D,price-file name
-260068,85-0769204,Boone Hospital Center,Columbia,MO,,1,1,https://hospitalpricedisclosure.com/download.aspx?ci=ZwX4h2zH3S*_*Sa7onYBZVMQ*-*,price-file name
+260068,85-0769204,Boone Hospital Center,Columbia,MO,1902817844,1,1,https://hospitalpricedisclosure.com/download.aspx?ci=ZwX4h2zH3S*_*Sa7onYBZVMQ*-*,price-file name
 260068,43-1279063,Boone Hospital Center,Columbia,MO,,0,1,,"IRS 990 Schedule H (CLIFTONLARSONALLEN LLP, tax year ending 2024-12-31; facility 'BOONE HOSPITAL CENTER', matched by zip+address)"
 260009,44-0552490,Bothwell Regional Health Center,Sedalia,MO,,1,1,https://apim.services.craneware.com/api-pricing-transparency/api/public/29e5138541334399eeb6c162035996be/charges/mrf,price-file name
 260057,44-0668347,Cameron Regional Medical Center,Cameron,MO,,1,1,https://www.cameronregional.org/440668347_cameron-regional-medical-center_standardcharges.csv,price-file name
@@ -2480,8 +2488,8 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 261301,43-0906258,Ellett Memorial Hospital,Appleton City,MO,,1,1,https://ellettmemorial.com/_common/documents/patients/430906258_ellett-memorial-hospital_standardcharges.csv,price-file name
 261322,43-1080811,Excelsior Springs Hospital,Excelsior Springs,MO,,1,1,https://hospitalpricetransparencyfiles.com/excelsior-springs-city-hospital/431080811_Excelsior-Springs-City-Hospital_standardcharges.csv,price-file name
 260142,44-0655986,Fitzgibbon Hospital,Marshall,MO,,0,1,,"IRS 990 Schedule H (Forvis Mazars LLP, tax year ending 2024-04-30; facility 'JOHN FITZGIBBON MEMORIAL HOSPITAL', matched by zip+address)"
-260137,43-1704371,Freeman Health System - Freeman West,Joplin,MO,,0,1,,"IRS 990 Schedule H (Forvis Mazars LLP, tax year ending 2024-03-31; facility 'FREEMAN HEALTH SYSTEM', matched by zip+address)"
-261331,43-1240629,Freeman Neosho Hospital,Neosho,MO,,0,1,,"IRS 990 Schedule H (Forvis Mazars LLP, tax year ending 2024-03-31; facility 'FREEMAN NEOSHO HOSPITAL', matched by zip+address)"
+260137,43-1704371,Freeman Health System - Freeman West,Joplin,MO,,1,3,https://HospitalPriceDisclosure.com/download.aspx?pi=6jfsMTxTRHjVyzbY3hcASw*-*,price-file name
+261331,43-1240629,Freeman Neosho Hospital,Neosho,MO,,1,2,https://HospitalPriceDisclosure.com/download.aspx?pi=kRmBnD6aD0e*_*NlViyBseoA*-*,price-file name
 260175,43-0975390,Golden Valley Memorial Hospital,Clinton,MO,,1,1,https://apim.services.craneware.com/api-pricing-transparency/api/public/e541183863a90b1bd92e5225829d0ea9/charges/mrf,price-file name
 260025,43-0662495,Hannibal Regional Hospital,Hannibal,MO,,1,1,https://sthpiprd.blob.core.windows.net/machine-readable-files/8042/430662495_hannibal-regional-hospital_standardcharges.csv,price-file name
 261321,43-1735565,Hedrick Medical Center,Chillicothe,MO,,1,1,https://www.saintlukeskc.org/hpt/11/431735565_HedrickMedicalCenter_standardcharges.json,price-file name
@@ -2599,6 +2607,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 250049,81-1097331,Beacham Memorial Hospital,Magnolia,MS,,1,1,https://freedombehavioral.com/wp-content/uploads/2026/11/811097331_beacham_memorial_hospital_standardcharges26.csv,price-file name
 251331,81-3257997,Bmh-Calhoun,Calhoun City,MS,,1,1,https://sites.bmhcc.org/-/media/Pricing-Documents/MS/813257997_baptist-memorial-hospitalcalhoun_standardcharges.zip,price-file name
 250100,62-1519754,Bmh-Golden Triangle,Columbus,MS,,1,1,https://sites.bmhcc.org/-/media/Pricing-Documents/MS/621519754_baptist-memorial-hospitalgolden-triangle_standardcharges.zip,price-file name
+250093,62-1812558,Bolivar Medical Center,Cleveland,MS,,1,1,https://hospitalpricedisclosure.com/Download.aspx?pi=eoROtF*_*Ds07dFfOoe4qILQ*-*,price-file name
 254007,20-0773985,Brentwood Behavioral Healthcare Of Ms,Flowood,MS,,1,1,https://uhsfilecdn.eskycity.net/bh/200773985_brentwood-ms_standardcharges.csv,price-file name
 251334,47-1298267,Choctaw Regional Medical Center,Ackerman,MS,,1,1,https://www.choctawregional.com/wp-content/uploads/2026/10/471298267_choctaw-regional-medical-center_standardcharges.csv,price-file name
 250067,64-0668465,Clay County Medical Corporation,West Point,MS,,1,1,https://apps.nmhs.net/files/pt_mrf/640668465_clay-county-medical-corporation_standardcharges.json,price-file name
@@ -2617,8 +2626,6 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 250124,64-0324402,Magee General Hospital,Magee,MS,,1,1,https://mghosp.org/magee-price-transparency/640324402_magee-general-hospital_standardcharges.csv,price-file name
 250009,64-0428003,Magnolia Regional Health Center,Corinth,MS,,1,1,https://www.mrhc.org/wp-content/uploads/2026/06/640428003_Magnolia_Regional_Health_Center_standardcharges-6.5.csv,price-file name
 250085,35-0868130,Marion General Hospital,Columbia,MS,,1,2,https://www.marionhealth.com/documents/35-0868130_Marion-General-Hospital_Standard-Charges.csv,price-file name
-250019,64-6010232,Memorial Hospital At Gulfport,Gulfport,MS,1073606901,1,1,https://memorialhealthsystem.pt.panaceainc.com/MRFDownload/memorialhealthsystem/memorialgulfport,price-file name
-250175,59-2754033,Memorial Hospital Biloxi,Biloxi,MS,,1,1,https://memorialhealthsystem.pt.panaceainc.com/MRFDownload/memorialhealthsystem/memorialbiloxi,price-file name
 250072,64-0907122,Merit Health Central,Jackson,MS,,1,1,https://www.merithealthcentral.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/640907122_merit-health-central_standardcharges.csv,price-file name
 250038,64-6008520,Merit Health Madison,Canton,MS,1194770404,1,4,https://www.umc.edu/Healthcare/Patients-and-Visitors/Bill%20Pay/Pricing%20Files/646008520-1194770404_university-of-mississippi-medical-center_standardcharges.csv,price-file name
 250084,64-0833457,Merit Health Natchez,Natchez,MS,,1,1,https://www.merithealthnatchez.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/640833457_merit-health-natchez_standardcharges.csv,price-file name
@@ -2675,7 +2682,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 271389,47-4718253,Bozeman Health Big Sky Medical Center,Big Sky,MT,,1,1,https://bozemanhealth.org/wp-content/uploads/2025/01/01/474718253_big-sky-medical-center_standardcharges.json,price-file name
 271389,81-0232121,Bozeman Health Big Sky Medical Center,Big Sky,MT,,0,1,,"IRS 990 Schedule H (Eide Bailly LLP, tax year ending 2024-12-31; facility 'Big Sky Medical Center', matched by zip+address)"
 270057,47-4717998,Bozeman Health Deaconess Hospital,Bozeman,MT,,1,1,https://bozemanhealth.org/wp-content/uploads/2025/01/01/474717998_deaconess-regional-medical-center_standardcharges.json,price-file name
-271320,81-0241755,Cabinet Peaks Medical Center,Libby,MT,,1,1,https://cabinetpeaks.pt.panaceainc.com/MRFDownload/cabinetpeaks/cabinetpeaks,price-file name
+271320,81-0241755,Cabinet Peaks Medical Center,Libby,MT,,0,1,,"IRS 990 Schedule H (Eide Bailly LLP, tax year ending 2024-03-31; facility 'Cabinet Peaks Medical Center', matched by zip+address)"
 271345,23-7169043,Central Montana Medical Center,Lewistown,MT,,0,1,,"IRS 990 Schedule H (Eide Bailly LLP, tax year ending 2024-06-30; facility 'Central Montana Medical Center', matched by zip+address)"
 271323,81-0475376,Clark Fork Valley Hospital,Plains,MT,,0,1,,"IRS 990 Schedule H (DZA PLLC, tax year ending 2024-12-31; facility 'CLARK FORK VALLEY HOSPITAL', matched by zip+address)"
 271335,81-0303913,Community Hospital Of Anaconda,Anaconda,MT,,0,1,,"IRS 990 Schedule H (DZA PLLC, tax year ending 2024-12-31; facility 'COMMUNITY HOSPITAL OF ANACONDA', matched by zip+address)"
@@ -2692,7 +2699,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 271336,81-0247969,Logan Health - Whitefish,Whitefish,MT,,1,1,https://HospitalPriceDisclosure.com/Download.aspx?pi=FdPNqgcn*_*TDE47QlrE*__*fuQ*-*,price-file name
 270051,23-7293874,Logan Health Medical Center,Kalispell,MT,,1,1,https://HospitalPriceDisclosure.com/Download.aspx?pi=nlnNge8MhLiec440RvxqVQ*-*,price-file name
 271329,81-0236460,Madison Valley Medical Center,Ennis,MT,,1,1,https://mrfs.hyvehealthcare.com/MadisonValleyHospital/810236460_madison-valley-hospital-inc_standardcharges.csv,price-file name
-271305,81-0269223,McCone County Health Center,Circle,MT,,1,1,https://mcconecounty.pt.panaceainc.com/MRFDownload/mcconecounty/mcconecounty,price-file name
+271305,81-0269223,McCone County Health Center,Circle,MT,,0,1,,"IRS 990 Schedule H (GREEN HEALTH GROUP PC, tax year ending 2024-06-30; facility 'MCCONE COUNTY HEALTH CENTER', matched by zip+name)"
 271331,81-0421823,Mineral Community Hospital,Superior,MT,,0,1,,"IRS 990 Schedule H (DINGUS ZARECOR &amp; ASSOCIATES PLLC, tax year ending 2024-06-30; facility 'MINERAL COMMUNITY HOSPITAL', matched by zip+address)"
 271304,47-3448483,Missouri River Medical Center,Fort Benton,MT,,1,2,https://www.benefis.org/app/files/public/6b9acda4-fa4b-4d2c-b09f-072262faa536/473448483_BenefisCommunityHospitalsIncMRMC_standardcharges.csv,price-file name
 271306,81-0255832,Mountainview Medical Center,White Sulphur Spring,MT,,1,1,https://www.mvmc.org/documents/content/810255832_mountainview-medical-center-inc._standardcharges.csv,price-file name
@@ -2762,7 +2769,6 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 341304,56-2072002,Ecu Health Bertie Hospital,Windsor,NC,,1,1,https://www.ecuhealth.org/mrf-files/562072002_ecu-health-bertie-hospital_standardcharges.zip,price-file name
 340040,56-0585243,Ecu Health Medical Center,Greenville,NC,,1,2,https://www.ecuhealth.org/mrf-files/560585243_ecu-health-medical-center_standardcharges.zip,price-file name
 340151,56-0989789,Ecu Health North Hospital,Roanoke Rapids,NC,,1,1,https://www.ecuhealth.org/mrf-files/560989789_ecu-health-north-hospital_standardcharges.zip,price-file name
-341328,88-3616696,Erlanger Murphy Medical Center,Murphy,NC,1861194086,1,3,https://erlanger.pt.panaceainc.com/MRFDownload/erlanger/baroness,price-file name
 341303,56-1936354,Firsthealth Montgomery Memorial Hosp,Troy,NC,,0,2,,"IRS 990 Schedule H (Forvis Mazars LLP, tax year ending 2024-09-30; facility 'FIRSTHEALTH MONTGOMERY MEMORIAL HOSPITAL', matched by name+city)"
 340115,56-1936354,Firsthealth Moore Regional Hospital,Pinehurst,NC,,0,2,,"IRS 990 Schedule H (Forvis Mazars LLP, tax year ending 2024-09-30; facility 'FirstHealth Moore Regional Hospital - PINEHURST', matched by zip+address)"
 340116,35-2547114,Frye Regional Medical Center,Hickory,NC,,1,1,https://www.fryemedctr.com/docs/ahfryemedicalcenterlibraries/hcl/mrf3q26/352547114_frye-regional-medical-center_standardcharges.csv,price-file name
@@ -2776,8 +2782,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 344014,62-1692189,Holly Hill Mental Health Services,Raleigh,NC,,1,1,https://uhsfilecdn.eskycity.net/bh/621692189_holly-hill_standardcharges.csv,price-file name
 340097,83-0343789,Hugh Chatham Memorial Hospital,Elkin,NC,1881614071,1,2,https://sthpiprd.blob.core.windows.net/machine-readable-files/100323/830343789-1881614071_wrmc-hospital-operating-corporation_standardcharges.csv,price-file name
 340097,56-0642846,Hugh Chatham Memorial Hospital,Elkin,NC,,0,1,,"IRS 990 Schedule H (Forvis Mazars LLP, tax year ending 2024-09-30; facility 'HUGH CHATHAM MEMORIAL HOSPITAL', matched by zip+address)"
-344036,56-0591303,Iredell Davis Behavioral Health Hospital,Statesville,NC,1417783705,1,2,https://iredell.pt.panaceainc.com/MRFDownload/iredell/idbhh,price-file name
-340039,56-0591303,Iredell Memorial Hospital Inc,Statesville,NC,1417944224,1,2,https://iredell.pt.panaceainc.com/MRFDownload/iredell/iredell,price-file name
+340039,56-0591303,Iredell Memorial Hospital Inc,Statesville,NC,1417944224,1,1,https://iredell.pt.panaceainc.com/MRFDownload/iredell/iredell,price-file name
 341327,56-0845824,J Arthur Dosher Memorial Hospital,Southport,NC,,1,1,https://hospitalpricetransparencyfiles.com/j-arthur-dosher-memorial-hospital/560845824_J-Arthur-Dosher-Memorial-Hospital_standardcharges.csv,price-file name
 344023,27-0933057,Julian F Keith Alcohol & Drug Abuse Tx,Black Mountain,NC,,1,1,https://www.ncdhhs.gov/documents/jfk-machine-readable-charge-sheet/open,price-file name
 342012,52-2085555,Kindred Hospital Greensboro,Greensboro,NC,,1,9,https://hospitalpricedisclosure.com/download.aspx?pi=R1aJh8PdcPIS5ZsS*__*P2pwA*-*,price-file name
@@ -2907,6 +2912,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 280023,47-0376601,Chi Health St. Francis,Grand Island,NE,1982675955,1,1,https://www.chihealth.com/content/dam/chihealthcom/documents/patients-and-visitors/financial-assistance/price-transparency-standard-charges/470376601-1982675955_saint-francis-medical-center_standardcharges.json,price-file name
 283301,47-0379754,Children's Nebraska,Omaha,NE,,1,1,https://childrensnebraska.pt.panaceainc.com/MRFDownload/childrensnebraska/childrensnebraska,price-file name
 280111,47-0542043,"Columbus Community Hospital, Inc",Columbus,NE,,1,1,https://apim.services.craneware.com/api-pricing-transparency/api/public/7a5b17a8f7a5fd3972038ec65aab46c7/charges/mrf,price-file name
+281363,47-0533373,Community Hospital,McCook,NE,,1,1,https://communitymccook.pt.panaceainc.com/MRFDownload/communitymccook/communitymccook,price-file name
 281352,47-0421272,"Community Medical Center, Inc",Falls City,NE,,1,1,https://secure.claraprice.net/price-transparency/NTWZ-1713817372531/machine-readable/470421272_community-medical-center_standardcharges.json,price-file name
 281327,47-6007486,Cozad Community Hospital,Cozad,NE,,1,1,https://secure.claraprice.net/price-transparency/YWBX-1689949782535/machine-readable/476007486_cozad-community-hospital_standardcharges.json,price-file name
 281354,47-0841285,Crete Area Medical Center,Crete,NE,,1,1,https://www.bryanhealth.com/app/files/public/9842650c-a0de-44db-a986-624a6e336a94/470841285_crete-area-medical-center_standardcharges.csv,price-file name
@@ -3006,7 +3012,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 313035,63-1254173,Encompass Health Rehab Hospital Of Tinton Falls,Tinton Falls,NJ,,1,1,https://edge.sitecorecloud.io/encompasshee178-encompasshed9db-prodb258-07da/media/Project/EncompassHealth/encompasshealth/Files/1-price-transparency/631254173_Encompass-Health-Rehabilitation-Hospital-of-Tinton-Falls-a-Joint-Venture-with-Monmouth-Medical-Center_standardcharges.csv,price-file name
 313029,63-1105897,Encompass Health Rehab Hospital Of Toms River,Toms River,NJ,,1,1,https://edge.sitecorecloud.io/encompasshee178-encompasshed9db-prodb258-07da/media/Project/EncompassHealth/encompasshealth/Files/1-price-transparency/631105897_Encompass-Health-Rehabilitation-Hospital-of-Toms-River_standardcharges.csv,price-file name
 313036,26-2414472,Encompass Health Rehab Hospital Of Vineland,Vineland,NJ,,1,1,https://edge.sitecorecloud.io/encompasshee178-encompasshed9db-prodb258-07da/media/Project/EncompassHealth/encompasshealth/Files/1-price-transparency/262414472_Encompass-Health-Rehabilitation-Hospital-of-Vineland_standardcharges.csv,price-file name
-310045,22-1487173,Englewood Hospital And Medical Center,Englewood,NJ,,1,1,https://englewood.pt.panaceainc.com/MRFDownload/englewood/englewood,price-file name
+310045,22-1487173,Englewood Hospital And Medical Center,Englewood,NJ,,0,1,,"IRS 990 Schedule H (WithumSmithBrown PC, tax year ending 2024-12-31; facility 'ENGLEWOOD HOSPITAL AND MEDICAL CENTER', matched by zip+address)"
 314012,22-1714106,Hackensack Meridian Health Carrier Clinic,Belle Mead,NJ,1225039399,1,1,https://www.hackensackmeridianhealth.org/-/media/Project/HMH/HMH/Public/Files/CDM/20270101/Carrier Clinic/221714106-1225039399_hmh-carrier-behavioral-health-inc_standardcharges.csv,price-file name
 310130,26-4051248,Hackensack Meridian Health Pascack Valley Medical,Westwood,NJ,,1,1,https://cdn.ardenthealthservices.com/price-transparency/26-4051248_Hackensack-Meridian-at-Pascack-Valley_standardchanges.csv,price-file name
 312025,22-1487576,Hackensack Meridian Ltach,Perth Amboy,NJ,1457456279,1,10,https://www.hackensackmeridianhealth.org/-/media/Project/HMH/HMH/Public/Files/CDM/20270101/Hackensack University Medical Center/221487576-1457456279_hmh-hospitals-corporation_standardcharges.csv,price-file name
@@ -3083,7 +3089,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 320002,85-0106941,Christus St Vincent Regional Medical Center,Santa Fe,NM,,1,1,https://www.christushealth.org/-/media/christus-health/plan-care/files/bill-pay/machine-readable-files/850106941_stvincentregionalmedicalcenter_standardcharges.json,price-file name
 323033,84-5065073,Clearsky Rehabilitation Hospital Of Rio Rancho Llc,Rio Rancho,NM,,1,1,https://clearskyhealth.com/cmt/845065073_Clearsky-Rehabilitation-Hospital-of-Rio-Rancho_standardcharges.csv,price-file name
 320065,84-4273963,Covenant Health Hobbs Hospital,Hobbs,NM,,1,1,https://pricetransparency.providence.org/txnm/live/844273963_covenant-health-hobbs-hospital_standardcharges.json,price-file name
-321302,85-0105601,Dr Dan C Trigg Memorial Hospital,Tucumcari,NM,,1,7,https://onbaseext.phs.org/PEL/DisplayDocument?ContentID=PEL_00954561,price-file name
+321302,85-0105601,Dr Dan C Trigg Memorial Hospital,Tucumcari,NM,,0,7,,"IRS 990 Schedule H (ERNST &amp; YOUNG US LLP, tax year ending 2024-12-31; facility 'DR DAN C TRIGG MEMORIAL HOSPITAL', matched by zip+address)"
 320006,74-2870118,Eastern New Mexico Medical Center,Roswell,NM,,1,1,https://www.enmmc.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/742870118_eastern-new-mexico-medical-center_standardcharges.csv,price-file name
 323027,63-1011171,Encompass Health Rehabilitation Hospital Of Albuqu,Albuquerque,NM,,1,1,https://edge.sitecorecloud.io/encompasshee178-encompasshed9db-prodb258-07da/media/Project/EncompassHealth/encompasshealth/Files/1-price-transparency/631011171_Encompass-Health-Rehabilitation-Hospital-of-Albuquerque_standardcharges.csv,price-file name
 320094,93-2615903,Exceptional Community Hospital-Farmington,Farmington,NM,,1,1,https://ehc24.com/wp-content/uploads/2026/04/932615903_exceptional-community-hospital-farmington_standardcharges.csv,price-file name
@@ -3092,7 +3098,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 324013,90-0822423,Haven Behavioral Hospital Of Albuquerque,Albuquerque,NM,,1,1,https://oceanshealthcare.com/wp-content/uploads/2026/07/900822423_Haven-Behavioral-Hospital-Albuquerue_standardcharges.csv,price-file name
 321310,85-0289839,Holy Cross Hospital A Div Of Taos Health Systems,Taos,NM,,0,1,,"IRS 990 Schedule H (CLIFTONLARSONALLEN LLP, tax year ending 2024-05-31; facility 'TAOS HEALTH SYSTEMS INC', matched by zip+address)"
 322002,85-0415191,Kindred Hospital Albuquerque,Albuquerque,NM,,1,1,https://hospitalpricedisclosure.com/download.aspx?pi=OC*__*g5zGZDVTLbrwoe0Ne*__*Q*-*,price-file name
-321306,85-0105601,Lincoln County Medical Center,Ruidoso,NM,,1,7,https://onbaseext.phs.org/PEL/DisplayDocument?ContentID=PEL_00954562,price-file name
+321306,85-0105601,Lincoln County Medical Center,Ruidoso,NM,,0,7,,"IRS 990 Schedule H (ERNST &amp; YOUNG US LLP, tax year ending 2024-12-31; facility 'LINCOLN COUNTY MEDICAL CENTER', matched by zip+address)"
 320033,03-0390794,Los Alamos Medical Center,Los Alamos,NM,,1,1,https://www.losalamosmedicalcenter.com/docs/ahlosalamosmedicalcenterlibraries/hcl/mrf3q262/030390794_los-alamos-medical-center_standardcharges.csv,price-file name
 320009,85-0327237,Lovelace Medical Center,Albuquerque,NM,,1,4,https://cdn.ardenthealthservices.com/price-transparency/85-0327237_Lovelace-Medical-Center_standardcharges.csv,price-file name
 320086,85-0327237,Lovelace Regional Hospital - Roswell,Roswell,NM,,1,4,https://cdn.ardenthealthservices.com/price-transparency/85-0327237_Lovelace-Regional-Hospital-Roswell_standardcharges.csv,price-file name
@@ -3102,8 +3108,9 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 320018,27-0085482,Memorial Medical Center,Las Cruces,NM,,1,1,https://www.mmclc.org/docs/ahmemorialmedicalcenterlibraries/hcl/mrf3q262/270085482_memorial-medical-center-las-cruces_standardcharges.csv.zip,price-file name
 321307,85-0323546,Miners' Colfax Medical Center,Raton,NM,,1,1,https://minershosp.slicedhealth.io/pricer/850323546_miners-colfax-medical-center_standardcharges.csv,price-file name
 320085,75-2905434,Mountain View Regional Medical Center,Las Cruces,NM,,1,1,https://www.mountainviewregional.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/752905434_mountainview-regional-medical-center_standardcharges.csv,price-file name
+323026,85-6000565,New Mexico Rehabilitation Center,Roswell,NM,,1,1,https://www.nmhealth.org/publication/view/general/9914/,price-file name
 324012,80-0895526,"Peak Behavioral Health Services, Llc",Santa Teresa,NM,,1,1,https://peakbehavioral.com/800895526_sbh-el-paso-llc_standardcharges.json,price-file name
-320022,85-0105601,Plains Regional Medical Center,Clovis,NM,,1,7,https://onbaseext.phs.org/PEL/DisplayDocument?ContentID=PEL_00954558,price-file name
+320022,85-0105601,Plains Regional Medical Center,Clovis,NM,,0,7,,"IRS 990 Schedule H (ERNST &amp; YOUNG US LLP, tax year ending 2024-12-31; facility 'PLAINS REGIONAL MEDICAL CENTER', matched by zip+address)"
 320011,85-0105601,Presbyterian Espanola Hospital,Espanola,NM,,1,7,https://onbaseext.phs.org/PEL/DisplayDocument?ContentID=PEL_00954556,price-file name
 320021,85-0105601,Presbyterian Hospital,Albuquerque,NM,,1,7,https://onbaseext.phs.org/PEL/DisplayDocument?ContentID=PEL_00954557,price-file name
 320090,85-0105601,Presbyterian Santa Fe Medical Center,Santa Fe,NM,,0,7,,"IRS 990 Schedule H (ERNST &amp; YOUNG US LLP, tax year ending 2024-12-31; facility 'PRESBYTERIAN SANTA FE MEDICAL CENTER', matched by zip+address)"
@@ -3157,11 +3164,11 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 330079,14-1731786,Adirondack Medical Center - Saranac Lake,Saranac Lake,NY,,1,1,https://adirondackhealth.box.com/shared/static/r0wsvcixd88hvcijkyv3zb9tj7grjy57.csv,price-file name
 330013,14-1338307,Albany Medical Center Hospital,Albany,NY,1376577247,1,1,https://albany.pt.panaceainc.com/MRFDownload/albany/albanyamc,price-file name
 330013,47-3869194,Albany Medical Center Hospital,Albany,NY,,0,4,,"IRS 990 Schedule H (KPMG LLP, tax year ending 2024-12-31; facility 'ALBANY MEDICAL CENTER HOSPITAL', matched by zip+address)"
-330090,16-0743905,Arnot Ogden Medical Center,Elmira,NY,,1,1,https://CayugaHealth.pt.panaceainc.com/MRFDownload/CayugaHealth/aomc,price-file name
+330090,16-0743905,Arnot Ogden Medical Center,Elmira,NY,1083605661,1,1,https://CayugaHealth.pt.panaceainc.com/MRFDownload/CayugaHealth/aomc,price-file name
 330235,15-0532054,Auburn  Community  Hospital,Auburn,NY,,1,1,https://www.auburnhospital.org/wp-content/uploads/2025/01/150532054_auburn-community-hospital_standardcharges-2.zip,price-file name
 330085,15-0539039,Aurelia Osborn Fox Memorial Hospital,Oneonta,NY,,1,1,https://rca.elevatepfs.com/ptapp/api/cdm/export/oneclick?recno=dd4a45c34a73e2921ffde17ee78f43a8c88559f85c6b2678e820a524e2e22ecd,price-file name
 330136,13-5596796,Bassett Healthcare,Cooperstown,NY,,1,1,https://rca.elevatepfs.com/ptapp/api/cdm/export/oneclick?recno=638791007d7220c77dfc6b49d7b49d68d4d69a772af088f9448b9759d927eebd,price-file name
-330204,13-2655001,Bellevue Hospital Center,New York,NY,1073535027,1,11,https://nychh.pt.panaceainc.com/MRFDownload/nychh/bellevue,price-file name
+330204,13-2655001,Bellevue Hospital Center,New York,NY,1073535027,1,10,https://nychh.pt.panaceainc.com/MRFDownload/nychh/bellevue,price-file name
 330111,16-0743921,Bertrand Chaffee Hospital,Springville,NY,,1,1,https://s3.amazonaws.com/ycubaa-production-marlin-1-charge-management-public/facilities/a7b918c3-56d9-410c-bec6-e3d86fde3f92/160743921_BERTRAND-CHAFFEE-HOSPITAL_standardcharges.zip,price-file name
 333301,13-1739922,Blythedale Children's Hospital,Valhalla,NY,,1,1,https://www.blythedale.org/documents/13-1739922blythedale-children-s-hospitalstandardcharges,price-file name
 330135,14-1347717,Bon Secours Community Hospital,Port Jervis,NY,,1,1,https://www.wmchealth.org/141347717_BonSecoursCommunityHospital_standardcharges.csv,price-file name
@@ -3196,7 +3203,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 331302,14-1364513,Elizabethtown Community Hospital,Elizabethtown,NY,,1,1,https://www.uvmhealth.org/sites/default/files/141364513_elizabethtown-community-hospital_standardcharges.csv,price-file name
 331310,13-4111638,Ellenville Regional Hospital,Ellenville,NY,,1,1,https://images.pricetransparency.healthcare/ellenville/134111638_ellenville-regional-hospital_standardcharges.csv,price-file name
 330153,14-1338428,Ellis Hospital,Schenectady,NY,,1,1,https://www.ellismedicine.org/141338428_ellis-hospital_standardcharges.csv,price-file name
-330128,13-2655001,Elmhurst Hospital Center,Elmhurst,NY,1063426377,1,11,https://nychh.pt.panaceainc.com/MRFDownload/nychh/elmhurst,price-file name
+330128,13-2655001,Elmhurst Hospital Center,Elmhurst,NY,1063426377,1,10,https://nychh.pt.panaceainc.com/MRFDownload/nychh/elmhurst,price-file name
 330219,83-0382654,Erie County Medical Center,Buffalo,NY,,1,1,https://www.ecmc.edu/wp-content/uploads/2023/03/830382654_erie-county-medical-center_standardcharges.json,price-file name
 330074,16-0743024,F F Thompson Hospital,Canandaigua,NY,,1,1,https://www.urmc.rochester.edu/getmedia/7431070f-e78c-434a-b517-59ac67e44f05/160743024-FREDERICK-FERRIS-THOMPSON-HOSPITAL-standardcharges.csv,price-file name
 330193,11-1631781,Flushing Hospital Medical Center,Flushing,NY,,1,1,https://apim.services.craneware.com/api-pricing-transparency/api/public/83c245ec517e2e9e1e399eb95c1fc202/charges/mrf,price-file name
@@ -3215,24 +3222,23 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 334048,13-3746997,Gracie Square Hosp,New York,NY,,1,1,https://nyp.widen.net/content/3dto7eb4a5/original/133746997-Gracie-Square-Hospital-Standard-Charges.zip,price-file name
 334012,14-1663311,Greater Binghamton Health Center,Binghamton,NY,,1,14,https://omh.ny.gov/omhweb/adults/141663311_nysomh_standardcharges.csv,price-file name
 330175,15-0532079,Guthrie Cortland Regional Medical Center,Cortland,NY,,1,1,https://guthrieclinic.sharepoint.com/:x:/s/External/spam/IQAriS0NKIVeRZrNsbuPOkYTARasCSf3S2zK_BpFipNLcFo?e=qXGXbO&download=1,price-file name
-330240,13-2655001,Harlem Hospital Center,New York,NY,1033124961,1,11,https://nychh.pt.panaceainc.com/MRFDownload/nychh/harlem,price-file name
 330224,14-1338470,Healthalliance Hospital Marys Avenue Campus,Kingston,NY,,1,1,https://www.wmchealth.org/141338470_HealthAlliance_MaryAvenue_standardcharges.csv,price-file name
-332008,13-2655001,Henry J Carter Specialty Hospital,New York,NY,1992713564,1,11,https://nychh.pt.panaceainc.com/MRFDownload/nychh/henry-carter,price-file name
+332008,13-2655001,Henry J Carter Specialty Hospital,New York,NY,1992713564,1,10,https://nychh.pt.panaceainc.com/MRFDownload/nychh/henry-carter,price-file name
 330164,16-0743037,Highland Hospital,Rochester,NY,,1,1,https://www.urmc.rochester.edu/getmedia/5479e418-958b-4a8a-b3ab-610f5962d661/160743037-HIGHLAND-HOSPITAL-OF-ROCHESTER-standardcharges.csv,price-file name
 330270,13-1624135,Hospital For Special Surgery,New York,NY,1598703019,1,1,https://d2cg6hcwj0g0z0.cloudfront.net/131624135-1598703019_ny-society-for-the-relief-of-ruptured-and-crippled-maintaing-the-hospital-for-special-surgery_standardcharges.json,price-file name
 330267,13-1740120,Hudson Valley Hospital Center,Cortlandt Manor,NY,,1,2,https://nyp.widen.net/content/gtk2b9ya33/original/131740120_NewYork-Presbyterian-Hudson-Valley_standardcharges.json.zip,price-file name
 334001,14-1663311,Hutchings Psychiatric Ctr,Syracuse,NY,,1,14,https://omh.ny.gov/omhweb/adults/141663311_nysomh_standardcharges.csv,price-file name
 330800,16-0835446,Ira Davenport Memorial Hospital,Bath,NY,,1,1,https://CayugaHealth.pt.panaceainc.com/MRFDownload/CayugaHealth/idmh,price-file name
-330127,13-2655001,Jacobi Medical Center,Bronx,NY,1679587679,1,11,https://nychh.pt.panaceainc.com/MRFDownload/nychh/jacobi,price-file name
+330127,13-2655001,Jacobi Medical Center,Bronx,NY,1679587679,1,10,https://nychh.pt.panaceainc.com/MRFDownload/nychh/jacobi,price-file name
 330014,11-1631788,Jamaica Hospital Medical Center,Jamaica,NY,,1,1,https://apim.services.craneware.com/api-pricing-transparency/api/public/66476b8b2599ba3a17ad1a6da4202812/charges/mrf,price-file name
 330185,11-1639818,John T Mather Memorial Hospital  Of Port Jefferson,Port Jefferson,NY,,0,1,,"IRS 990 Schedule H (John T Mather Memorial Hospital, tax year ending 2024-12-31; facility 'JOHN T MATHER MEMORIAL HOSPITAL', matched by zip+address)"
 330096,22-2807681,Jones Memorial Hospital,Wellsville,NY,,1,1,https://www.urmc.rochester.edu/getmedia/636ee711-58e5-4a53-abe8-aac528ae0614/222807681-JONES-MEMORIAL-HOSPITAL-standardcharges.csv,price-file name
 330005,16-1533232,Kaleida Health,Buffalo,NY,,1,1,https://hospitalpricedisclosure.com/download.aspx?pi=8O1flKb9ncxmFbwWjt6PBg*-*,price-file name
 330102,16-0762843,Kenmore Mercy Hospital,Kenmore,NY,,1,1,https://www.chsbuffalo.org/wp-content/uploads/2026/09/16-0762843_Kenmore-Mercy-Hospital_StandardCharges.csv,price-file name
-330202,13-2655001,Kings County Hospital Center,Brooklyn,NY,1043224355,1,11,https://nychh.pt.panaceainc.com/MRFDownload/nychh/kings,price-file name
+330202,13-2655001,Kings County Hospital Center,Brooklyn,NY,1043224355,1,10,https://nychh.pt.panaceainc.com/MRFDownload/nychh/kings,price-file name
 330119,13-1624070,Lenox Hill Hospital,New York,NY,,0,1,,"IRS 990 Schedule H (Lenox Hill Hospital, tax year ending 2024-12-31; facility 'LENOX HILL HOSPITAL', matched by zip+address)"
 331317,15-6000458,Lewis County General Hospital,Lowville,NY,,1,1,https://drive.google.com/uc?export=download&id=13mFnUz0RdxrD5yoCS6ffQ00ODiwVQAAk,price-file name
-330080,13-2655001,Lincoln Medical & Mental Health Center,Bronx,NY,1427063270,1,11,https://nychh.pt.panaceainc.com/MRFDownload/nychh/lincoln-medical,price-file name
+330080,13-2655001,Lincoln Medical & Mental Health Center,Bronx,NY,1427063270,1,10,https://nychh.pt.panaceainc.com/MRFDownload/nychh/lincoln-medical,price-file name
 331311,15-0533578,Little Falls Hospital,Little Falls,NY,,1,1,https://rca.elevatepfs.com/ptapp/api/cdm/export/oneclick?recno=8fb0fd248ce07d4d38c1724a4d5be384ea5d0043e9eb19e341526134ae7716fc,price-file name
 330141,13-3971298,Long Island Community Hospital,Patchogue,NY,1487743480,1,2,https://standard-charges-prod.s3.amazonaws.com/pricing_files/133971298-1487743480_nyu-langone-health-suffolk_standardcharges.csv,price-file name
 330141,11-1704595,Long Island Community Hospital,Patchogue,NY,,0,1,,"IRS 990 Schedule H (ERNST &amp; YOUNG US LLP, tax year ending 2024-08-31; facility 'LONG ISLAND COMMUNITY HOSPITAL AT NYU LANGONE HEALTH', matched by zip+address)"
@@ -3244,7 +3250,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 330154,91-2154267,Memorial Hospital For Cancer And Allied Diseases,New York,NY,,0,1,,"IRS 990 Schedule H (ERNST &amp; YOUNG US LLP, tax year ending 2024-12-31; facility 'MEMORIAL HOSPITAL FOR CANCER AND ALLIED DISEASES', matched by name+city)"
 330279,16-0756336,Mercy Hospital Of Buffalo,Buffalo,NY,,1,1,https://www.chsbuffalo.org/wp-content/uploads/2026/09/16-0756336_Mercy-Hospital-of-Buffalo_StandardCharges.csv,price-file name
 330259,11-1635088,Mercy Medical Center,Rockville Centre,NY,,1,1,https://mrfs.hyvehealthcare.com/CHSLI/111635088_mercy-hospital_standardcharges.json,price-file name
-330199,13-2655001,Metropolitan Hospital Center,New York,NY,1013924372,1,11,https://nychh.pt.panaceainc.com/MRFDownload/nychh/metropolitan,price-file name
+330199,13-2655001,Metropolitan Hospital Center,New York,NY,1013924372,1,10,https://nychh.pt.panaceainc.com/MRFDownload/nychh/metropolitan,price-file name
 334021,14-1663311,Mohawk Valley Psychiatric Center,Utica,NY,,1,14,https://omh.ny.gov/omhweb/adults/141663311_nysomh_standardcharges.csv,price-file name
 330059,13-1740114,Montefiore Medical Center,Bronx,NY,,1,1,https://assets.montefioreeinstein.org/patient-information/131740114_montefiore-medical-center_standardcharges.csv,price-file name
 330086,46-2916938,Montefiore Mount Vernon Hospital,Mount Vernon,NY,,1,1,https://assets.montefioreeinstein.org/patient-information/462916938_mount-vernon-hospital_standardcharges.csv,price-file name
@@ -3280,7 +3286,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 334013,14-1663311,Pilgrim Psychiatric Center,West Brentwood,NY,,1,14,https://omh.ny.gov/omhweb/adults/141663311_nysomh_standardcharges.csv,price-file name
 330331,11-3241243,Plainview Hospital,Plainview,NY,,0,1,,"IRS 990 Schedule H (PLAINVIEW HOSPITAL, tax year ending 2024-12-31; facility 'PLAINVIEW HOSPITAL', matched by zip+address)"
 330273,14-6019179,Putnam Hospital Center,Carmel,NY,,1,1,https://www.northwell.edu/sites/northwell.edu/files/machine-readable-files/146019179_putnam-hospital_standardcharges.zip,price-file name
-330231,13-2655001,Queens Hospital Center,Jamaica,NY,1801803903,1,11,https://nychh.pt.panaceainc.com/MRFDownload/nychh/queens,price-file name
+330231,13-2655001,Queens Hospital Center,Jamaica,NY,1801803903,1,10,https://nychh.pt.panaceainc.com/MRFDownload/nychh/queens,price-file name
 330028,74-3177454,Richmond University Medical Center,Staten Island,NY,,1,1,https://rumcsi.pt.panaceainc.com/MRFDownload/rumcsi/rumcsi,price-file name
 331309,81-0600548,River Hospital Clinics,Alexandria Bay,NY,,0,1,,"IRS 990 Schedule H (LUMSDEN &amp; MCCORMICK LLP, tax year ending 2024-12-31; facility 'RIVER HOSPITAL', matched by zip+address)"
 330125,16-0743134,Rochester General Hospital,Rochester,NY,,1,1,https://msc.rochesterregional.org/practitionerPortal/docs/MRF2026/160743134_rochester-general-hospital_standardcharges.csv,price-file name
@@ -3298,7 +3304,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 331322,84-3134268,"Slhs Massena, Inc",Massena,NY,,1,1,https://msc.rochesterregional.org/practitionerPortal/docs/MRF2026/843134268_massena-hospital-inc_standardcharges.csv,price-file name
 331314,16-0743192,Soldiers And Sailors Memorial Hospital Of Yates,Penn Yan,NY,,1,1,https://sthpiprd.blob.core.windows.net/machine-readable-files/7966/160743192_soldiers-and-sailors-hospital_standardcharges.csv,price-file name
 334043,14-1663311,South Beach Psychiatric Center,Staten Island,NY,,1,14,https://omh.ny.gov/omhweb/adults/141663311_nysomh_standardcharges.csv,price-file name
-330196,13-2655001,South Brooklyn Health,Brooklyn,NY,1124032982,1,11,https://nychh.pt.panaceainc.com/MRFDownload/nychh/south-brooklyn,price-file name
+330196,13-2655001,South Brooklyn Health,Brooklyn,NY,1124032982,1,10,https://nychh.pt.panaceainc.com/MRFDownload/nychh/south-brooklyn,price-file name
 334027,11-2837244,South Oaks Hosp,Amityville,NY,,0,1,,"IRS 990 Schedule H (THE LONG ISLAND HOME, tax year ending 2024-12-31; facility 'SOUTH OAKS HOSPITAL', matched by zip+address)"
 330205,14-1340100,St Anthony Community Hospital,Warwick,NY,,1,1,https://www.wmchealth.org/141340100_StAnthonysCommunityHospital_standardcharges.csv,price-file name
 330205,45-2964467,St Anthony Community Hospital,Warwick,NY,,0,3,,"IRS 990 Schedule H (ERNST &amp; YOUNG US LLP, tax year ending 2024-12-31; facility 'ST ANTHONY COMMUNITY HOSPITAL', matched by zip+address)"
@@ -3331,7 +3337,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 330801,16-0743222,"Westfield Memorial Hospital, Inc",Westfield,NY,,1,1,https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/160743222_westfield-memorial-hospital-inc_standardcharges.csv,price-file name
 330801,82-1406555,"Westfield Memorial Hospital, Inc",Westfield,NY,,0,6,,"IRS 990 Schedule H (PWC US Tax LLP, tax year ending 2024-12-31; facility 'AHN WESTFIELD MEMORIAL HOSPITAL', matched by zip+address)"
 330304,13-1740130,White Plains Hospital Center,White Plains,NY,,1,1,https://www.wphospital.org/clientfiles/getfile/131740130_white-plains-hospital_standardcharges.csv,price-file name
-330396,13-2655001,Woodhull Medical & Mental Health Center,Brooklyn,NY,1467469023,1,11,https://nychh.pt.panaceainc.com/MRFDownload/nychh/woodhull,price-file name
+330396,13-2655001,Woodhull Medical & Mental Health Center,Brooklyn,NY,1467469023,1,10,https://nychh.pt.panaceainc.com/MRFDownload/nychh/woodhull,price-file name
 330221,11-1631837,Wyckoff Heights Medical Center,Brooklyn,NY,,0,1,,"IRS 990 Schedule H (BDO USA, tax year ending 2024-12-31; facility 'WYCKOFF HEIGHTS MEDICAL CENTER', matched by zip+address)"
 330044,16-1576637,Wynn Hospital,Utica,NY,,1,1,http://www.mvhealthsystem.org/wp-content/uploads/2026/08/161576637_mvhs-inc_standardcharges.zip,price-file name
 331323,16-6002571,Wyoming County,Warsaw,NY,,1,1,https://apim.services.craneware.com/api-pricing-transparency/api/public/4be8e5d7452bc47c57cfa9afaa2bec25/charges/mrf,price-file name
@@ -3553,7 +3559,6 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 360123,34-1260978,Uh St John Medical Center,Westlake,OH,1841264868,1,1,https://sthpiprd.blob.core.windows.net/machine-readable-files/7893/341260978-1841264868_university-hospitals-health-system_standardcharges.csv,price-file name
 360123,90-0059117,Uh St John Medical Center,Westlake,OH,,0,4,,"IRS 990 Schedule H (DELOITTE TAX LLP, tax year ending 2024-12-31; facility 'UH ST JOHN MEDICAL CENTER', matched by zip+address)"
 361307,34-0714461,Uhhs Memorial Hospital Of Geneva,Geneva,OH,1225128432,1,2,https://sthpiprd.blob.core.windows.net/machine-readable-files/7899/340714461-1225128432_university-hospitals-health-system_standardcharges.csv,price-file name
-360010,34-0714771,Union Hospital,Dover,OH,,1,1,https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/union,price-file name
 360010,91-2153073,Union Hospital,Dover,OH,,0,17,,"IRS 990 Schedule H (ERNST &amp; YOUNG LLP, tax year ending 2024-12-31; facility 'THE UNION HOSPITAL ASSOCIATION', matched by zip+address)"
 360145,34-0714612,University Hospitals - Elyria Medical Center,Elyria,OH,1841299039,1,1,https://sthpiprd.blob.core.windows.net/machine-readable-files/7903/340714612-1841299039_university-hospitals-health-system_standardcharges.csv,price-file name
 360359,26-4827222,University Hospitals Ahuja Medical Center,Beachwood,OH,1609189604,1,2,https://sthpiprd.blob.core.windows.net/machine-readable-files/7890/264827222-1609189604_university-hospitals-health-system_standardcharges.csv,price-file name
@@ -3587,7 +3592,6 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 371300,73-6264482,Atoka County Medical Center,Atoka,OK,,1,1,https://secure.claraprice.net/price-transparency/FZHE-1782747358503/machine-readable/736264482_atoka-county-medical-center_standardcharges.json,price-file name
 370228,20-1547519,"Bailey Medical Center, Llc",Owasso,OK,,1,1,https://cdn.ardenthealthservices.com/price-transparency/20-1547519_Bailey-Medical-Center_standardcharges.csv,price-file name
 374027,87-1657745,Behavioral Health Center At Porter Health Village,Norman,OK,,1,1,https://oceanshealthcare.com/wp-content/uploads/2026/07/871657745_Behavioral-Health-Porter-Village_standardcharges.csv,price-file name
-374012,74-2362662,"Brookhaven Hospital, Llc",Tulsa,OK,,1,1,https://brookhaven.pt.panaceainc.com/MRFDownload/brookhaven/brookhaven,price-file name
 374023,20-2901605,Cedar Ridge Behavioral Hospital,Oklahoma City,OK,,1,1,https://uhsfilecdn.eskycity.net/bh/202901605_cedar-ridge_standardcharges.csv,price-file name
 370100,73-6060815,Choctaw Memorial Hospital,Hugo,OK,,1,1,https://choctawmemorial.com/wp-content/uploads/2026/04/736060815_choctaw-county-city-of-hugo-hospital-trust-authority-_standardcharges.csv,price-file name
 371307,73-6060907,Cimarron Memorial Hospital,Boise City,OK,,1,1,https://secure.claraprice.net/price-transparency/RSPS-1743612723843/machine-readable/736060907_cimarron-memorial-hospital_standardcharges.json,price-file name
@@ -3642,7 +3646,6 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 370234,26-1131647,"Oklahoma Heart Hospital South, Llc",Oklahoma City,OK,1841442274,1,1,https://www.okheart.com/wp-content/uploads/price-transparency/261131647-1841442274_Oklahoma-Heart-Hospital-South-LLC_standardcharges.json,price-file name
 370215,73-1575187,"Oklahoma Heart Hospital, Llc",Oklahoma City,OK,1083617005,1,1,https://www.okheart.com/wp-content/uploads/price-transparency/731575187-1083617005_Oklahoma-Heart-Hospital-LLC_standardcharges.json,price-file name
 370206,73-1538478,Oklahoma Spine Hospital,Oklahoma City,OK,,1,1,https://oklahomaspine.com/wp-content/uploads/731538478_Oklahoma-Spine-Hospital-LLC_standardcharges.csv,price-file name
-370210,73-1573733,"Oklahoma Surgical Hospital, Llc",Tulsa,OK,,1,1,https://oklahomasurgicalhospital.pt.panaceainc.com/MRFDownload/oklahomasurgicalhospital/oklahomasurgicalhospital,price-file name
 372004,81-2471465,Pam Health Specialty Hospital Of Oklahoma City,Oklahoma City,OK,,1,1,https://sthpiprd.blob.core.windows.net/machine-readable-files/10000/812471465_curahealth-oklahoma-llc_standardcharges.csv,price-file name
 373035,47-3895137,Pam Rehabilitation Hospital Of Tulsa,Tulsa,OK,,1,1,https://sthpiprd.blob.core.windows.net/machine-readable-files/10979/473895137_post-acute-medical-rehabilitation-hospital-of-tulsa-llc_standardcharges.csv,price-file name
 372018,46-2632812,Pam Specialty Hospital Of Tulsa,Tulsa,OK,,1,1,https://sthpiprd.blob.core.windows.net/machine-readable-files/10984/462632812_post-acute-specialty-hospital-of-tulsa-llc_standardcharges.csv,price-file name
@@ -3680,7 +3683,6 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 381320,93-0583856,Columbia Memorial Hospital,Astoria,OR,,1,1,https://hospitalpricetransparencyfiles.com/columbia-lutheran-charities/930583856_Columbia-Lutheran-Charities_standardcharges.csv,price-file name
 381312,93-0579541,Coquille Valley Hospital,Coquille,OR,,1,1,https://www.cvhospital.org/wp-content/uploads/2026/10/930579541_coquille-valley-hospital_standardcharges.csv,price-file name
 381322,93-0937095,Curry General Hospital,Gold Beach,OR,,1,1,https://www.curryhealthnetwork.com/docs/930937095_curry-general-hospital_standardcharges.csv,price-file name
-380014,93-0391573,Good Samaritan Regional Medical Center,Corvallis,OR,,1,1,https://samaritanhealth.pt.panaceainc.com/MRFDownload/samaritanhealth/goodsamaritan,price-file name
 381325,93-0425580,Good Shepherd Medical Center,Hermiston,OR,,1,1,https://mrfs.hyvehealthcare.com/GoodShepherdHealth/930425580_good-shepherd-health-care-system_standardcharges.csv,price-file name
 381321,93-0505325,Grande Ronde Hospital,La Grande,OR,,1,1,https://www.grh.org/clientfiles/GetFile/930505325_grande-ronde-hospital_standardcharges.csv,price-file name
 380021,93-0430029,Hillsboro Medical Center,Hillsboro,OR,,0,1,,"IRS 990 Schedule H (FORDHAM &amp; CO LLP, tax year ending 2024-06-30; facility 'HILLSBORO MEDICAL CENTER', matched by zip+address)"
@@ -3831,7 +3833,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 390198,25-1002937,Lecom Medical Center And Behavioral Health Pav,Erie,PA,,1,2,https://millcreekcommunityhospital.pg.quadax.revenuemasters.com/cdm-files/251002937_millcreek-community-hospital_standardcharges.csv,price-file name
 390133,23-1689692,Lehigh Valley Hospital,Allentown,PA,1164400131,1,1,https://lvhn.pt.panaceainc.com/MRFDownload/lvhn/lehigh,price-file name
 390338,24-0795623,Lehigh Valley Hospital - Dickson City,Dickson City,PA,1396402053,1,2,https://lvhn.pt.panaceainc.com/MRFDownload/lvhn/dicksoncity,price-file name
-390185,23-2421970,Lehigh Valley Hospital - Hazleton,Hazleton,PA,1548322720,1,1,https://lvhn.pt.panaceainc.com/MRFDownload/lvhn/hazleton,price-file name
+390185,23-2421970,Lehigh Valley Hospital - Hazleton,Hazleton,PA,,0,1,,"IRS 990 Schedule H (LEHIGH VALLEY HOSPITAL-HAZLETON, tax year ending 2024-06-30; facility 'LEHIGH VALLEY HOSPITAL - HAZLETON', matched by zip+address)"
 390430,86-3918453,Lehigh Valley Hospital - Macungie,Macungie,PA,1659150514,1,1,https://lvhn.pt.panaceainc.com/MRFDownload/lvhn/Macungie,price-file name
 390201,24-0795623,Lehigh Valley Hospital - Pocono,East Stroudsburg,PA,1568459436,1,2,https://lvhn.pt.panaceainc.com/MRFDownload/lvhn/pocono,price-file name
 390070,20-8065139,Lower Bucks Hospital,Bristol,PA,,0,7,,"IRS 990 Schedule H (DELOITTE TAX LLP, tax year ending 2024-12-31; facility 'PRIME HEALTHCARE SERVICES - LOWER BUCKS LLC', matched by zip+address)"
@@ -4086,6 +4088,8 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 433027,83-2549368,Encompass Health Rehab Hospital Of Sioux Falls,Sioux Falls,SD,,1,1,https://edge.sitecorecloud.io/encompasshee178-encompasshed9db-prodb258-07da/media/Project/EncompassHealth/encompasshealth/Files/1-price-transparency/832549368_Encompass-Health-Rehabilitation-Hospital-of-Sioux-Falls_standardcharges.csv,price-file name
 431322,46-0450523,Fall River Hospital - Cah,Hot Springs,SD,,1,1,https://www.frhssd.org/docs/460450523_Fall-River-Health-Services_standardcharges.csv,price-file name
 431301,36-3317416,Faulkton Area Medical Center,Faulkton,SD,,1,1,https://faulktonmedical.org/wp-content/uploads/363317416_Faulkton-Area-Medical-Center_standardcharges.csv,price-file name
+431313,33-1234289,Freeman Medical Center - Cah,Freeman,SD,,1,1,https://HospitalPriceDisclosure.com/download.aspx?pi=K5yg*__*IOCxcm1JwWDGVwrOw*-*,price-file name
+431313,43-1704371,Freeman Medical Center - Cah,Freeman,SD,,1,3,https://HospitalPriceDisclosure.com/download.aspx?pi=6jfsMTxTRHjVyzbY3hcASw*-*,price-file name
 431319,46-0361016,Hans P Peterson Memorial Hospital - Cah,Philip,SD,,1,1,https://www.philiphealthservices.com/460361016_Philip-Health-Services-Inc_standardcharges.csv,price-file name
 431335,46-0345312,Huron Regional Medical Center,Huron,SD,,1,1,https://huron.pt.panaceainc.com/MRFDownload/huron/huron,price-file name
 430779,46-6015787,Landmann Jungman Memorial Hospital Corporation,Scotland,SD,,0,1,,"IRS 990 Schedule H (EIDE BAILLY LLP, tax year ending 2024-06-30; facility 'LANDMANN-JUNGMAN MEMORIAL HOSPITAL CORPORATION', matched by zip+address)"
@@ -4147,9 +4151,8 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 443035,27-4344918,Encompass Health Rehabilitation Hospital Of Frankl,Franklin,TN,,1,1,https://edge.sitecorecloud.io/encompasshee178-encompasshed9db-prodb258-07da/media/Project/EncompassHealth/encompasshealth/Files/1-price-transparency/274344918_Encompass-Health-Rehabilitation-Hospital-of-Franklin_standardcharges.csv,price-file name
 443029,63-1107459,Encompass Health Rehabilitiation Hospital Of Memph,Memphis,TN,,1,2,https://edge.sitecorecloud.io/encompasshee178-encompasshed9db-prodb258-07da/media/Project/EncompassHealth/encompasshealth/Files/1-price-transparency/631107459_Encompass-Health-Rehabilitation-Hospital-of-Memphis-a-partner-of-Methodist-Healthcare_standardcharges.csv,price-file name
 444026,81-5407918,"Erlanger Behavioral Hospital, Llc",Chattanooga,TN,,1,1,https://www.erlangerbh.com/wp-content/uploads/pricing/2026/465/81-5407918_Erlanger-Behavioral-Health-LLC_standardcharges.csv,price-file name
-441306,88-3616696,Erlanger Bledsoe Hospital,Pikeville,TN,1336841568,1,3,https://erlanger.pt.panaceainc.com/MRFDownload/erlanger/bledsoe,price-file name
-440104,56-1844262,Erlanger Medical Center,Chattanooga,TN,,1,1,https://erlanger.pt.panaceainc.com/MRFDownload/erlanger/westcarolina,price-file name
-440104,88-3616696,Erlanger Medical Center,Chattanooga,TN,1336841568 1861194086,2,3,https://erlanger.pt.panaceainc.com/MRFDownload/erlanger/baroness,price-file name
+441306,88-3616696,Erlanger Bledsoe Hospital,Pikeville,TN,1336841568,1,2,https://erlanger.pt.panaceainc.com/MRFDownload/erlanger/bledsoe,price-file name
+440104,88-3616696,Erlanger Medical Center,Chattanooga,TN,1336841568,1,2,https://erlanger.pt.panaceainc.com/MRFDownload/erlanger/bledsoe,price-file name
 440110,62-1373691,Fort Loudon Medical Center,Lenoir City,TN,,1,1,https://mrfs.hyvehealthcare.com/CovenantHealth/621373691_fort-loudoun-medical-center_standardcharges.json,price-file name
 440125,62-0528340,Fort Sanders Regional Medical Center,Knoxville,TN,,1,1,https://mrfs.hyvehealthcare.com/CovenantHealth/620528340_fort-sanders-regional-medical-center_standardcharges.json,price-file name
 440184,62-0476282,Franklin Woods Community Hospital,Johnson City,TN,,1,7,https://www.balladhealth.org/sites/default/files/2026-10/620476282_franklin-woods-community-hospital_standardcharges.csv,price-file name
@@ -4174,6 +4177,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 444004,23-3044425,Lakeside Behavioral Health System,Memphis,TN,,1,1,https://uhsfilecdn.eskycity.net/bh/233044425_lakeside_standardcharges.csv,price-file name
 440081,62-1114867,Leconte Medical Center,Sevierville,TN,,1,1,https://mrfs.hyvehealthcare.com/CovenantHealth/621114867_leconte-medical-center_standardcharges.json,price-file name
 440102,88-2472117,Lincoln Medical Center,Fayetteville,TN,,1,1,https://hhlincolnhealth.org/wp-content/uploads/882472117_hh-health-system-lincoln-inc_standardcharges.csv,price-file name
+440187,62-1762419,Livingston Regional Hospital,Livingston,TN,,1,1,https://hospitalpricedisclosure.com/Download.aspx?pi=H9YBLIdJLmIpMHghfMTl5w*-*,price-file name
 441305,62-0988604,Macon Community Hospital,Lafayette,TN,,1,1,https://maconcommunityhospital.com/wp-content/uploads/2026/03/620988604_macon-community-hospital_standardcharges.csv,price-file name
 441309,62-1590713,Marshall Medical Center,Lewisburg,TN,,1,1,https://www.mauryregional.com/media/1aeabc163e0b4445a1b3ce91eb1da9b4/621590713_marshallmedicalcenter_standardcharges.csv,price-file name
 440073,62-6002623,Maury Regional Hospital,Columbia,TN,,1,1,https://www.mauryregional.com/media/42c4100084184d88b57912a2e42a5a17/626002623_mauryregionalmedicalcenter_standardcharges.csv,price-file name
@@ -4204,6 +4208,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 440175,62-1762364,Southern Tennessee Regional Health System Lawrence,Lawrenceburg,TN,,1,1,https://www.southerntnlawrenceburg.com/docs/ahstrhslawrenceburglibraries/hcl/mrf3q26/621762364_strhs-lawrenceburg_standardcharges.csv,price-file name
 440020,62-1762382,Southern Tennessee Regional Health System Pulaski,Pulaski,TN,,1,1,https://www.southerntnpulaski.com/docs/ahstrhspulaskilibraries/hcl/mrf3q26/621762382_strhs-pulaski_standardcharges.csv,price-file name
 440058,62-1762535,Southern Tennessee Regional Health System Winchest,Winchester,TN,,1,1,https://www.highpointhealthsystem.com/docs/ahhighpointhealthlibraries/hcl/mrf3q262/621762535_strhs-winchester_standardcharges.csv,price-file name
+443302,62-0646012,St Jude Childrens Research Hospital,Memphis,TN,,1,1,https://stjude.pt.panaceainc.com/MRFDownload/stjude/stjude,price-file name
 440068,62-1866028,Starr Regional Medical Center Athens,Athens,TN,,1,1,https://www.starrregional.com/docs/ahstarrregionalmedicalcenterlibraries/hcl/mrf3q26/621866028_athens-etowah-starr-regional_standardcharges.csv.zip,price-file name
 440084,62-0544855,Sweetwater Hospital Association,Sweetwater,TN,,1,1,https://sweetwaterhospital.org/wp-content/uploads/2026/07/620544855_sweetwater-hospital-association_standardcharges.csv,price-file name
 440018,62-0476282,Sycamore Shoals Hospital,Elizabethton,TN,,1,7,https://www.balladhealth.org/sites/default/files/2026-10/620476282_sycamore-shoals-hospital_standardcharges.csv,price-file name
@@ -4363,7 +4368,8 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 450108,74-2019736,Connally Memorial Medical Center,Floresville,TX,1871599829,1,1,https://app.box.com/shared/static/418zwo8q61v09h8ywjf0j7pssxu062vb.csv,price-file name
 452029,75-0827446,Continuecare Hospital At Hendrick Medical Center,Abilene,TX,1528064649,1,2,https://sthpiprd.blob.core.windows.net/machine-readable-files/8291/750827446-1528064649_hendrick-medical-center_standardcharges.csv,price-file name
 453300,75-2051646,Cook Childrens Medical Center,Fort Worth,TX,,0,1,,"IRS 990 Schedule H (Forvis Mazars LLP, tax year ending 2024-09-30; facility 'COOK CHILDREN'S MEDICAL CENTER', matched by zip+address)"
-453300,85-2354189,Cook Childrens Medical Center,Fort Worth,TX,,0,1,,"IRS 990 Schedule H (Forvis Mazars LLP, tax year ending 2024-09-30; facility 'COOK CHILDREN'S MEDICAL CENTER - PROSPER', matched by zip+address)"
+453300,85-2354189,Cook Childrens Medical Center,Fort Worth,TX,,0,2,,"IRS 990 Schedule H (Forvis Mazars LLP, tax year ending 2024-09-30; facility 'COOK CHILDREN'S MEDICAL CENTER - PROSPER', matched by zip+address)"
+453317,85-2354189,Cook Childrens Medical Center Prosper,Prosper,TX,,1,2,https://cookchildrens.pt.panaceainc.com/MRFDownload/cookchildrens/cookchildrensprosper,price-file name
 451331,75-1702162,Coon Memorial Hospital,Dalhart,TX,,1,1,https://dhchd.slicedhealth.io/pricer/751702162_dallam-hartley-counties-hospital-district_standardcharges.csv,price-file name
 452107,47-2655000,Cornerstone Hospital Conroe,Conroe,TX,,1,1,https://hospitalpricedisclosure.com/download.aspx?pi=z6XQ4o6sEMoIGn*__*gU0z3rA*-*,price-file name
 450825,74-2829611,Cornerstone Regional Hospital,Edinburg,TX,,1,1,https://uhsfilecdn.eskycity.net/ac/742829611_cornerstone-regional-hospital_standardcharges.csv,price-file name
@@ -4420,6 +4426,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 673052,27-0941690,Encompass Health Rehabilitation Hospital The Vinta,Houston,TX,,1,1,https://edge.sitecorecloud.io/encompasshee178-encompasshed9db-prodb258-07da/media/Project/EncompassHealth/encompasshealth/Files/1-price-transparency/270941690_Encompass-Health-Rehabilitation-Hospital-The-Vintage_standardcharges.csv,price-file name
 673034,26-0518706,Encompass Health Rehabilitation Hospital Vision Pa,Shenandoah,TX,,1,1,https://edge.sitecorecloud.io/encompasshee178-encompasshed9db-prodb258-07da/media/Project/EncompassHealth/encompasshealth/Files/1-price-transparency/260518706_Encompass-Health-Rehabilitation-Hospital-Vision-Park_standardcharges.csv,price-file name
 743030,88-2645917,Encompass Health Rehabilitation Of Houston At The,Houston,TX,,1,1,https://edge.sitecorecloud.io/encompasshee178-encompasshed9db-prodb258-07da/media/Project/EncompassHealth/encompasshealth/Files/1-price-transparency/882645917_Encompass-Health-Rehabilitation-Hospital-of-Houston-at-The-Medical-Center_standardcharges.csv,price-file name
+450833,62-1789402,Ennis Regional Medical Center,Ennis,TX,,1,1,https://hospitalpricedisclosure.com/Download.aspx?pi=7VLBZJKslFck7*_*nYB4PQFw*-*,price-file name
 743028,88-4184593,Exalt Health Rehabilitation Hospital Conroe,Conroe,TX,,1,1,https://cdn.sanity.io/files/iwinox4q/production/85a7f8890364b7b74404e38279e1a1bf38b18d82.csv/884184593_Exalt-Health-Rehabilitation-Hospital-Conroe_standardcharges.csv,price-file name
 670327,87-2999894,Exceptional Community Hospital Lubbock,Lubbock,TX,,1,1,https://ehc24.com/wp-content/uploads/2026/04/872999894_exceptional-community-hospital-lubbock_standardcharges.csv,price-file name
 450241,38-3850788,Faith Community Hospital,Jacksboro,TX,,1,1,https://fchtexas.slicedhealth.io/pricer/383850788_faith-community-hospital_standardcharges.csv,price-file name
@@ -4552,6 +4559,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 450661,62-1795574,Odessa Regional Medical Center,Odessa,TX,,1,1,https://www.odessaregional.com/wp-content/uploads/2026/04/621795574_OdessaTexasHospitalCompany_standardcharges_TX.csv,price-file name
 451364,74-1718215,Otto Kaiser Memorial Hospital,Kenedy,TX,1699772541,1,1,https://app.box.com/shared/static/975c4l216mwp1gfmjthalopzs6lqvq51.csv,price-file name
 451332,76-0698013,Palacios Community Medical Center,Palacios,TX,1780786699,1,1,https://app.box.com/shared/static/9mtys0qbxrki4w39ird1s4mnf0j8bxki.csv,price-file name
+450747,74-2791525,Palestine Regional Medical Center,Palestine,TX,,1,1,https://hospitalpricedisclosure.com/Download.aspx?pi=yOw81aK5LfnYa4nc0wQifw*-*,price-file name
 454141,47-1119399,Palms Behavioral Health,Harlingen,TX,,1,1,https://palmsbh.com/471119399_strategic-bh-brownsville-llc_standardcharges.json,price-file name
 450565,75-1256948,Palo Pinto General Hospital,Mineral Wells,TX,,1,1,https://ppgh.slicedhealth.io/pricer/751256948_palo-pinto-general-hospital_standardcharges.csv,price-file name
 673072,87-1708365,Pam Health Rehab Hospital Of Houston Heights,Houston,TX,,1,2,https://sthpiprd.blob.core.windows.net/machine-readable-files/10168/871708365_pam-rehabilitation-hospital-of-tavares-llc_standardcharges.csv,price-file name
@@ -4571,6 +4579,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 450196,33-1073948,Paris Regional Medical Center,Paris,TX,,1,1,https://www.parisregionalhealth.com/docs/ahparisregionalhealthlibraries/hcl/mrf3q263/331073948_paris-regional-medical-center_standardcharges.csv,price-file name
 450015,75-6004221,Parkland Health & Hospital System,Dallas,TX,,1,1,https://www.parklandhealth.org/Uploads/Public/Documents/PDFs/Reports-Discolures/2026/price%20transparency/756004221_parkland-health_standardcharges.csv_10162026.zip,price-file name
 451334,75-1188675,Parkview Hospital,Wheeler,TX,,1,1,https://secure.claraprice.net/price-transparency/YHGJ-1784232189801/machine-readable/751188675_parkview-hospital_standardcharges.json,price-file name
+450400,62-1692446,Parkview Regional Hospital,Mexia,TX,,1,1,https://hospitalpricedisclosure.com/Download.aspx?pi=Sr85DkJmpPQdPNFr96h9tw*-*,price-file name
 451300,75-0703337,Parmer County Community Hospital,Friona,TX,,0,1,,"IRS 990 Schedule H (Forvis Mazars LLP, tax year ending 2024-09-30; facility 'PARMER COUNTY COMMUNITY HOSPITAL', matched by zip+address)"
 451389,74-6002963,Pecos County Memorial Hospital,Fort Stockton,TX,,1,1,https://secure.claraprice.net/price-transparency/DJBC-1682097829390/machine-readable/746002963_pecos-county-tx_standardcharges.json,price-file name
 454148,83-4209160,Perimeter Behavioral Hospital Of Arlington,Arlington,TX,,1,1,https://www.perimeterhealthcare.com/arlington/834209160_Perimeter-Behavioral-Hospital-of-Arlington_standardcharges.csv,price-file name
@@ -4759,6 +4768,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 493301,54-0506321,Childrens Hospital Of The Kings Daughters Inc,Norfolk,VA,,1,1,https://www.chkd.org/media/5yhlxvtl/540506321_childrens-hospital-of-the-kings-daughters_standardcharges.csv,price-file name
 490112,54-1779911,Cjw Medical Center,Richmond,VA,,2,2,https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/54-1779911_CHIPPENHAM-HOSPITAL_standardcharges.json?si=pt-json-access-policy&spr=https&sv=2024-11-04&sr=c&sig=o5IofreS%2F7ETlsnhPakPWCwHVVUZRobywQ5wUKGjVuQ%3D,price-file name
 490060,54-1058953,Clinch Valley Medical Center,Richlands,VA,,1,1,https://www.clinchvalleyhealth.com/docs/clinchvalleyhealthlibraries/hcl/mrf3q26/541058953_clinch-valley-medical-center_standardcharges.csv.zip,price-file name
+490098,54-0551711,Community Memorial Hospital,South Hill,VA,,1,1,https://urldefense.com/v3/__https:/vcuhealth.pt.panaceainc.com/MRFDownload/vcuhealth/vcucommunitymemorialhospital__;!!JqxBPMk!mOcOmC-wRsyqvW9oP8tVbu46_Pj-TZtfpAN2ZWljc3XQVbpmW8SnXp6J2Phjl4zbQ9y2D-k-Jg2ulasmQpq9MSH-$,price-file name
 493300,02-0567575,Cumberland Hospital Llc,New Kent,VA,,1,1,https://uhsfilecdn.eskycity.net/bh/020567575_cumberland-hospital_standardcharges.csv,price-file name
 491303,77-0599553,Dickenson Community Hospital,Clintwood,VA,,1,1,https://www.balladhealth.org/sites/default/files/2026-03/770599553_dickenson-community-hospital_standardcharges.zip,price-file name
 494023,62-1410313,Dominion Hospital,Falls Church,VA,,1,1,https://www.hcadam.com/api/public/content/b9c397853ac0449a92cda769cbd96578?download=true,price-file name
@@ -4839,6 +4849,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 490019,54-0622371,Uva Health Culpeper Medical Center,Culpeper,VA,,1,1,https://brand.uvahealth.com/api/asset/eyJjbGllbnRJZCI6bnVsbCwiaWQiOjE2NDEwNCwidGltZXN0YW1wIjoxNzkyNTIzNzc0LCJ2ZXJzaW9uIjoxNzkyNTIwODk0fQ:uva-health:sXdCvDXKV215GaLT0MaaZT0ujex8u4WEKYaT1Nvxn9M/download,price-file name
 490144,54-0696355,Uva Health Haymarket Medical Center,Haymarket,VA,,1,2,https://brand.uvahealth.com/api/asset/eyJjbGllbnRJZCI6bnVsbCwiaWQiOjE2NDEwMiwidGltZXN0YW1wIjoxNzkyNTIzNzc0LCJ2ZXJzaW9uIjoxNzkyNTIwODUxfQ:uva-health:CYJL8z3x9GOFZkjwLeQRIn-vTQud5xWbKRttdhRBs6c/download,price-file name
 490045,54-0696355,Uva Health Prince William Medical Center,Manassas,VA,,1,2,https://brand.uvahealth.com/api/asset/eyJjbGllbnRJZCI6bnVsbCwiaWQiOjE2NDEwMywidGltZXN0YW1wIjoxNzkyNTIzNzc0LCJ2ZXJzaW9uIjoxNzkyNTIwODY1fQ:uva-health:0Fy3YGWShIQI0wR5BcGDh7NMamjELnuHmOBFEzYjiYQ/download,price-file name
+490084,54-1489410,Vcu Health Tappahannock Hospital,Tappahannock,VA,,1,1,https://urldefense.com/v3/__https:/vcuhealth.pt.panaceainc.com/MRFDownload/vcuhealth/vcuhealthtappahannockhospital__;!!JqxBPMk!mOcOmC-wRsyqvW9oP8tVbu46_Pj-TZtfpAN2ZWljc3XQVbpmW8SnXp6J2Phjl4zbQ9y2D-k-Jg2ulasmQvvOh5wx$,price-file name
 494025,54-1414205,Virginia Beach Psychiatric Center,Virginia Beach,VA,,1,1,https://uhsfilecdn.eskycity.net/bh/541414205_va-beach_standardcharges.csv,price-file name
 490050,54-0505989,Virginia Hospital Center,Arlington,VA,,0,1,,"IRS 990 Schedule H (CROWE LLP, tax year ending 2024-12-31; facility 'VIRGINIA HOSPITAL CENTER', matched by zip+address)"
 490033,80-0584319,Warren Memorial Hospital,Front Royal,VA,,0,6,,"IRS 990 Schedule H (VALLEY HEALTH SYSTEM, tax year ending 2024-12-31; facility 'WARREN MEMORIAL HOSPITAL', matched by zip+name)"
@@ -5097,6 +5108,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 521352,42-1017512,Upland Hills Health,Dodgeville,WI,,0,1,,"IRS 990 Schedule H (WIPFLI LLP, tax year ending 2024-09-30; facility 'UPLAND HILLS HEALTH INC', matched by zip+address)"
 523028,46-3262602,Uw Health Rehabilitation Hospital,Madison,WI,,1,1,https://www.uwhealthrehabhospital.com/docs/irfuwhealthrehabilitationhospitallibraries/mar2026/463262602_madison-rehabilitation-hospital--llc_standardcharges.csv.zip,price-file name
 521348,39-0806404,Vernon Memorial Hospital,Viroqua,WI,,1,1,https://hospitalpricetransparencyfiles.com/vernon-memorial-healthcare-inc/390806404_Vernon-Memorial-Healthcare-Inc_standardcharges.csv,price-file name
+520116,47-3937424,Watertown Memorial Hospital,Watertown,WI,,1,1,https://hospitalpricedisclosure.com/Download.aspx?pi=ogdlopNDdhPXQBHfTqbnOg*-*,price-file name
 520116,39-1030310,Watertown Memorial Hospital,Watertown,WI,,0,1,,"IRS 990 Schedule H (WIPFLI LLP, tax year ending 2024-09-30; facility 'WATERTOWN REGIONAL MEDICAL CENTER LLC', matched by zip+address)"
 520008,39-0910727,Waukesha Memorial Hospital,Waukesha,WI,,0,1,,"IRS 990 Schedule H (PLANTE &amp; MORAN PLLC, tax year ending 2024-09-30; facility 'PROHEALTH WAUKESHA MEMORIAL HOSPITAL INC', matched by zip+address)"
 521327,39-0806265,Waupun Memorial Hospital,Waupun,WI,,1,1,https://hospitalpricedisclosure.com/download.aspx?pi=qrjjGipjrFx4NGWFLmvnSg*-*&f=p22CpYLrWLxCnt4HoK7iZA*-*,price-file name
@@ -5129,6 +5141,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 514011,27-3128197,"Highland-Clarksburg Hospital, Inc",Clarksburg,WV,,0,1,,"IRS 990 Schedule H (GRAY GRIFFITH &amp; MAYS AC, tax year ending 2024-09-30; facility 'HIGHLAND - CLARKSBURG HOSPITAL', matched by zip+address)"
 511320,55-0462730,Jackson General Hospital,Ripley,WV,,1,1,https://wvumedicine.org/wp-content/uploads/2026/08/550462730_Community-Health-Association_standardcharges.csv,price-file name
 511319,55-0359755,Jefferson Medical Center,Ranson,WV,,1,1,https://wvumedicine.org/wp-content/uploads/2026/08/550359755_Jefferson-Medical-Center-_standardcharges.csv,price-file name
+510048,05-0539357,Logan Regional Medical Center,Logan,WV,,1,1,https://hospitalpricedisclosure.com/Download.aspx?pi=ONe08OU5VouZQeeOlB0azA*-*,price-file name
 511303,55-0629032,Minnie Hamilton Health System,Grantsville,WV,,1,1,https://hospitalpricetransparencyfiles.com/minnie-hamilton-health-care-center-inc/550629032_Minnie-Hamilton-Health-Care-Center-Inc_standardcharges.csv,price-file name
 510093,85-3994078,Mon Health Marion,Whitehall,WV,,1,1,https://marionneighborhoodhospital.pg.quadax.revenuemasters.com/cdm-files/853994078_mon-health-marion-neighborhood-hospital_standardcharges.csv,price-file name
 510024,23-7441353,Mon Health Medical Center,Morgantown,WV,,1,1,https://monhealthmedicalcenter.pg.quadax.revenuemasters.com/cdm-files/237441353_mon-health-medical-center_standardcharges.csv,price-file name
@@ -5141,6 +5154,7 @@ ccn,ein,name,city,state,npi,n_price_files,ccns_with_this_ein,example_price_file,
 514008,20-2652863,River Park Hospital,Huntington,WV,,1,1,https://uhsfilecdn.eskycity.net/bh/202652863_river-park_standardcharges.csv,price-file name
 510012,55-0440086,Rivers Health,Point Pleasant,WV,,1,1,https://hospitalpricetransparencyfiles.com/pleasant-valley-hospital-inc/550440086_Pleasant-Valley-Hospital-Inc_standardcharges.csv,price-file name
 511306,55-0484469,Roane General Hospital,Spencer,WV,,0,1,,"IRS 990 Schedule H (Baker Tilly Advisory Group LP, tax year ending 2024-09-30; facility 'Roane General Hospital', matched by zip+address)"
+511304,55-0681264,Sistersville General Hospital,Sistersville,WV,,1,1,https://HospitalPriceDisclosure.com/Download.aspx?pi=ezKKe3b8wfY6RicI20GCow*-*,price-file name
 511321,55-0356996,"St Joseph's Hospital Of Buckhannon, Inc",Buckhannon,WV,,1,1,https://wvumedicine.org/wp-content/uploads/2026/08/550356996_St.-Josephs-Hospital-of-Buckhannon-Inc._standardcharges.csv,price-file name
 510007,55-0357050,St Marys Medical Center,Huntington,WV,,1,1,https://www.st-marys.org/static/550357050_St-Marys-Medical-Center_standardcharges.csv,price-file name
 510038,55-0422958,Stonewall Jackson Memorial Hospital Company,Weston,WV,,1,1,https://stonewalljacksonhospital.pg.quadax.revenuemasters.com/cdm-files/550422958_stonewall-jackson-memorial-hospital_standardcharges.csv,price-file name
